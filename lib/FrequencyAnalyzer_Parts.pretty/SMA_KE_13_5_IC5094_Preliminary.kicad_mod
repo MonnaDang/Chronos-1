@@ -1,0 +1,241 @@
+(footprint "SMA_KE_13_5_IC5094_Preliminary"
+    (version 20260206)
+    (generator "pcbnew")
+    (generator_version "10.0")
+    (layer "F.Cu")
+    (descr "ThegioiIC IC5094 SMA-KE-13.5 male vertical PCB connector; preliminary nominal 5.1mm square pin centres inferred from seller drawing 2554 (6mm outer/4.2mm inner). Ground drill 2.2mm for flat pins; centre drill 1.3mm. Confirm sample: seller drawing 11727 differs.")
+    (tags "SMA THT Female Jack Vertical ExtendedLegs")
+    (property "Reference" "REF**"
+        (at 0 -4.75 0)
+        (layer "F.SilkS")
+        (uuid "51841592-7fca-460b-adb5-b41bf42fd4e9")
+        (effects
+            (font
+                (size 1 1)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Value" "SMA-KE-13.5"
+        (at 0 5 0)
+        (layer "F.Fab")
+        (uuid "13ed5223-87b1-421b-9f00-dd133cd079b4")
+        (effects
+            (font
+                (size 1 1)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Datasheet" "https://www.thegioiic.com/sma-ke-13-5-dau-rf-sma-duc-dai-13-5mm-chan-thang-han-pcb"
+        (at 0 0 0)
+        (unlocked yes)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "fa7cc841-47c0-4dd0-ae91-d69544262026")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Description" ""
+        (at 0 0 0)
+        (unlocked yes)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "23a6e4f1-c182-4522-bb15-09aa1158fc19")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (attr through_hole)
+    (duplicate_pad_numbers_are_jumpers no)
+    (fp_line
+        (start -3.68 -1.8)
+        (end -3.68 1.8)
+        (stroke
+            (width 0.12)
+            (type solid)
+        )
+        (layer "F.SilkS")
+        (uuid "3b711e6f-b013-4473-a271-312d3bd2a071")
+    )
+    (fp_line
+        (start -1.8 -3.68)
+        (end 1.8 -3.68)
+        (stroke
+            (width 0.12)
+            (type solid)
+        )
+        (layer "F.SilkS")
+        (uuid "2792df22-8a2a-443c-b9a8-3d04d0be6f98")
+    )
+    (fp_line
+        (start -1.8 3.68)
+        (end 1.8 3.68)
+        (stroke
+            (width 0.12)
+            (type solid)
+        )
+        (layer "F.SilkS")
+        (uuid "c8828b0f-2b22-471a-9d02-f5e78dc19664")
+    )
+    (fp_line
+        (start 3.68 -1.8)
+        (end 3.68 1.8)
+        (stroke
+            (width 0.12)
+            (type solid)
+        )
+        (layer "F.SilkS")
+        (uuid "2f9f4f38-dbfa-464f-a83e-d382996bd680")
+    )
+    (fp_line
+        (start -4.25 -4.25)
+        (end -4.25 4.25)
+        (stroke
+            (width 0.05)
+            (type solid)
+        )
+        (layer "F.CrtYd")
+        (uuid "98d515cf-3bd1-4128-838b-e5160265cd96")
+    )
+    (fp_line
+        (start -4.25 -4.25)
+        (end 4.25 -4.25)
+        (stroke
+            (width 0.05)
+            (type solid)
+        )
+        (layer "F.CrtYd")
+        (uuid "e50372ae-ab0d-4c46-8b79-2ac9ef69ce05")
+    )
+    (fp_line
+        (start 4.25 4.25)
+        (end -4.25 4.25)
+        (stroke
+            (width 0.05)
+            (type solid)
+        )
+        (layer "F.CrtYd")
+        (uuid "2b11f780-fa61-4a50-984a-827c4af97d98")
+    )
+    (fp_line
+        (start 4.25 4.25)
+        (end 4.25 -4.25)
+        (stroke
+            (width 0.05)
+            (type solid)
+        )
+        (layer "F.CrtYd")
+        (uuid "5d0a5888-7a6e-473d-a1e4-3ee0397e9d3c")
+    )
+    (fp_line
+        (start -3.25 -3.25)
+        (end -3.25 3.25)
+        (stroke
+            (width 0.1)
+            (type solid)
+        )
+        (layer "F.Fab")
+        (uuid "71c4a596-5b01-437d-92ea-312d79caf5df")
+    )
+    (fp_line
+        (start -3.25 -3.25)
+        (end 3.25 -3.25)
+        (stroke
+            (width 0.1)
+            (type solid)
+        )
+        (layer "F.Fab")
+        (uuid "13aab0b0-8fdf-4ab0-bdf1-9561b93e98b0")
+    )
+    (fp_line
+        (start -3.25 3.25)
+        (end 3.25 3.25)
+        (stroke
+            (width 0.1)
+            (type solid)
+        )
+        (layer "F.Fab")
+        (uuid "7dab9c73-d0d8-4db6-8134-d5d64010a19c")
+    )
+    (fp_line
+        (start 3.25 -3.25)
+        (end 3.25 3.25)
+        (stroke
+            (width 0.1)
+            (type solid)
+        )
+        (layer "F.Fab")
+        (uuid "65589324-10dd-4565-9f9b-e752151bc917")
+    )
+    (fp_circle
+        (center 0 0)
+        (end 3.175 0)
+        (stroke
+            (width 0.1)
+            (type solid)
+        )
+        (fill no)
+        (layer "F.Fab")
+        (uuid "3d7dadf9-268c-4e09-b64e-78051f8107a7")
+    )
+    (fp_text user "${REFERENCE}"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (uuid "a3ef9494-2ec5-4ce7-8d9a-992aa839cbc7")
+        (effects
+            (font
+                (size 1 1)
+                (thickness 0.15)
+            )
+        )
+    )
+    (pad "1" thru_hole circle
+        (at 0 0)
+        (size 2.05 2.05)
+        (drill 1.3)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "06922035-9f3c-4ea4-8c05-34b2fbd9131d")
+    )
+    (pad "2" thru_hole circle
+        (at -2.55 -2.55)
+        (size 2.8 2.8)
+        (drill 2.2)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "7505ce9e-c9fd-4b49-8f94-4c1387247306")
+    )
+    (pad "2" thru_hole circle
+        (at -2.55 2.55)
+        (size 2.8 2.8)
+        (drill 2.2)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "37e80528-d139-4259-ada3-7fb2c6a984c0")
+    )
+    (pad "2" thru_hole circle
+        (at 2.55 -2.55)
+        (size 2.8 2.8)
+        (drill 2.2)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "a40e17c5-fe4e-4f20-88ea-f3791e89f959")
+    )
+    (pad "2" thru_hole circle
+        (at 2.55 2.55)
+        (size 2.8 2.8)
+        (drill 2.2)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "035e20de-b221-4c21-84c5-7157b3c4ce83")
+    )
+    (embedded_fonts no)
+)

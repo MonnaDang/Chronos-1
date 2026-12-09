@@ -1,0 +1,12 @@
+R0P3 - 12/09/2026, Update on schematic:
+- Add block diagram and function block.  
+- Update power flag, change resistor for 3.3V and 5V LDO. 
+
+R0P2 - 12/08/2026, Update on schematic:
+- Update schematic hierarchy and note. 
+- Update buck supply circuit to +/-8V.
+
+R0P1 - 12/07/2026, Update on schematic
+- Change Opamp AD8066 to AD8009AR
+- Change ADC Vref 2.5V to 1.5V with resistor programable.
+- Change the V-I measurement to ABB measurement concept. 

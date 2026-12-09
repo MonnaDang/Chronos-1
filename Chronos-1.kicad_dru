@@ -1,0 +1,42 @@
+(version 1)
+(rule "50Ohm_Top"
+	(layer "F.Cu")
+	(constraint track_width (min 0.150876mm) (opt 0.150876mm) (max 0.150876mm))
+)
+(rule "50Ohm_L3"
+	(layer "In3.Cu")
+	(constraint track_width (min 0.141986mm) (opt 0.141986mm) (max 0.141986mm))
+)
+(rule "50Ohm_Bottom"
+	(layer "B.Cu")
+	(constraint track_width (min 0.150876mm) (opt 0.150876mm) (max 0.150876mm))
+)
+(rule DP_90Ohm_L3
+	(layer "In3.Cu")
+	(constraint track_width (min 0.141986mm) (opt 0.141986mm) (max 0.141986mm))
+	(constraint diff_pair_gap (min 0.2032mm) (opt 0.2032mm) (max 0.2032mm))
+	(condition "A.hasNetclass('90_OHM')")
+)
+(rule Fanout_PWR
+	(constraint track_width (min 0.381mm) (opt 0.381mm) (max 0.381mm))
+	(condition "A.hasNetclass('Power')")
+)
+(rule "Copper to hole_10mil"
+	(constraint hole_clearance (min 0.254mm))
+)
+(rule "Vias under SMD 1"
+	(constraint disallow via)
+	(condition "A.Pad_Type == 'SMD'")
+)
+(rule "Minimum thermal relief spoke count 1"
+	(constraint min_resolved_spokes 2)
+)
+(rule DP_90Ohm_Top
+	(layer "Top")
+	(constraint track_width (min 0.150876mm) (opt 0.150876mm) (max 0.150876mm))
+	(constraint diff_pair_gap (min 0.2032mm) (opt 0.2032mm) (max 0.2032mm))
+	(condition "A.hasNetclass('90_OHM')")
+)
+(rule "Hole to hole_9mil"
+	(constraint hole_to_hole (min 0.2286mm))
+)
