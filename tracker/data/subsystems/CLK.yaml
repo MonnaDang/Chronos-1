@@ -1,0 +1,42 @@
+id: CLK
+type: subsystem
+title: Clock and synchronization
+blocks:
+- id: CLK-SMP-001
+  title: ADC sample clock
+- id: CLK-DDS-001
+  title: DDS reference
+depends_on:
+- PWR
+sources:
+- docs/subsystems/CLK.md
+- hardware/kicad/07_DSS_and_ADC_Acquisition.kicad_sch
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: in_progress
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: unknown
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

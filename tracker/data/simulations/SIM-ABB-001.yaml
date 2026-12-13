@@ -1,0 +1,22 @@
+id: SIM-ABB-001
+type: simulation
+title: Programmable bridge prototype
+state: in_progress
+category: simulation
+requirements:
+- REQ-SYS-001
+subsystems:
+- AFE
+- DAQ
+sources:
+- ltspice/00_workspace/03_adc-front-end/programmable-abb-validation/schematics/ABB-final.asc
+criteria: Check amplifier stability, ADC span, noise and range performance under documented
+  model conditions. Production limits TBD.
+result: Nominal low-ohmic cases are reported. Some stability margins are inconclusive.
+revision: Prototype model; exact R0P3 equivalence unknown
+configuration: Nominal 1–10 mΩ cases, 25 Ω source and feedback, 1 V p-p drive, as
+  documented.
+evidence:
+- ltspice/00_workspace/03_adc-front-end/programmable-abb-validation/reports/ABB-validation.md
+input_hashes:
+  ltspice/00_workspace/03_adc-front-end/programmable-abb-validation/schematics/ABB-final.asc: c06896b53801749443dd90948a761b2bdaa011a041ac6b79624d5741324cc06a

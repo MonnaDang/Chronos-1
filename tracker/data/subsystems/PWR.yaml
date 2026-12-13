@@ -1,0 +1,43 @@
+id: PWR
+type: subsystem
+title: Power management
+blocks:
+- id: PWR-IN-001
+  title: Input protection
+- id: PWR-BUCK-001
+  title: Positive and negative conversion
+- id: PWR-LDO-001
+  title: Regulation and distribution
+depends_on: []
+sources:
+- docs/subsystems/PWR.md
+- hardware/kicad/04_Power_Supply.kicad_sch
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: in_progress
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: unknown
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

@@ -1,0 +1,11 @@
+id: ISS-DAQ-001
+type: issue
+title: ADC scaling provenance
+state: pending
+sources:
+- hardware/kicad/Changelist.txt
+- ltspice/00_workspace/03_adc-front-end/programmable-abb-validation/reports/ABB-validation.md
+related:
+- SIM-ABB-001
+result: Reconcile the configured R0P3 reference with the simulation span before reusing
+  code utilization or calibration values.

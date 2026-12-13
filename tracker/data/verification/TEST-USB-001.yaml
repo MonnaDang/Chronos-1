@@ -1,0 +1,88 @@
+id: TEST-USB-001
+type: test
+title: FX2LP loopback prototype build
+state: passed
+category: implementation
+requirements: []
+subsystems:
+- USB
+sources:
+- firmware/fx2/01_MasterFIFO_LoopBack/build.ps1
+- firmware/fx2/01_MasterFIFO_LoopBack/firmware.c
+- firmware/fx2/01_MasterFIFO_LoopBack/dscr.a51
+- firmware/fx2/01_MasterFIFO_LoopBack/gpif_waveform.c
+- firmware/fx2/01_MasterFIFO_LoopBack/gpif_waveform.h
+criteria: Build script exits successfully and produces firmware.hex.
+result: Built in an isolated directory. Two SDCC optimizer warnings. Hardware execution
+  was outside this check.
+revision: Local loopback prototype; hardware applicability unknown
+configuration: 'Windows, isolated copy of relocated firmware inputs, SDCC 4.6.0 #16555.'
+evidence:
+- docs/verification/fx2-build.md
+input_hashes:
+  firmware/fx2/01_MasterFIFO_LoopBack/build.ps1: 606ba9951ec53e10074d71c459715e73f414dc77118f7420325ee6a7f01227d2
+  firmware/fx2/01_MasterFIFO_LoopBack/dscr.a51: 24b584e8f4a56d36d6b51baa90ac23a65c7a1c27c0167f5ecd42fec78ac6e958
+  firmware/fx2/01_MasterFIFO_LoopBack/firmware.c: 0af63fb7150f673313d89daf9bd8765fa6d7317bcd542f8b0aab81313006aa08
+  firmware/fx2/01_MasterFIFO_LoopBack/gpif_waveform.c: 0966da0c8273c23ecc2d4b391bd1ad5b61eb47a7705c79cf121a654c73d6d299
+  firmware/fx2/01_MasterFIFO_LoopBack/gpif_waveform.h: d4216b80536e13cf00a38c32ebcf4000c8a4a954f164477509a3f57dab1453f0
+  firmware/fx2/fx2lib-master/include/autovector.h: acb2ba9cef486a5a6474f4ca9b9bf2711d3b6fd03fc62c0f964de663bddbb4e8
+  firmware/fx2/fx2lib-master/include/delay.h: c1bd0601656fbf448624f180dfc95294937bd9d9bc22eea3c5b28c61302e9b4f
+  firmware/fx2/fx2lib-master/include/eputils.h: 65ae0e29a12a86c129df6f63fe14e17ca22e9e2768ea2fba0a5dcf95f014a1d6
+  firmware/fx2/fx2lib-master/include/fx2ints.h: 67f515eba07325f57a92f3010f6ef0b4062e3f19305e03cd2c1dd35bafda8559
+  firmware/fx2/fx2lib-master/include/fx2macros.h: b7602b52e57133a6a4cc33a37ea2325318d47c84280d654815af1929a8a2dd57
+  firmware/fx2/fx2lib-master/include/fx2regs.h: e476afca636c2ac11a5e72e76ac77a7fd607ca382fb72346518c92537f07f228
+  firmware/fx2/fx2lib-master/include/fx2types.h: 27739519b78f2e358939eb2eec0ce6c14f43a0ba0b8fa71e187f1490b846bb01
+  firmware/fx2/fx2lib-master/include/gpif.h: c30ba838cd359018e3d1bccf9dcacc37ba2764a299e0f6d9baf90156c219791f
+  firmware/fx2/fx2lib-master/include/i2c.h: 45172fa6a1b992b20ef51f67fe3ac95cee66dff70dc91929e5c9d3f86196a0a7
+  firmware/fx2/fx2lib-master/include/lights.h: 69ea83aed4db521d5badb348a76816b995d2a0db2615215a9586e85b1f598582
+  firmware/fx2/fx2lib-master/include/serial.h: 00eeb6c976870440cc28607aa7dd7905e1ee7eaecbf23fe179a9f90ffd4f4c15
+  firmware/fx2/fx2lib-master/include/setupdat.h: d4f87c3f4824995e82429ce5f05bb7e6b937e1706024d3ce6a0752309d82a053
+  firmware/fx2/fx2lib-master/lib/delay.c: 80d4043241b20ecfb193ddd9012ecda10a54ef95562e7572eb9b11ea92daed7e
+  firmware/fx2/fx2lib-master/lib/eputils.c: 18d3f65a17abe3a4a43b2f826ab1a0433765f40fb5f42cd9a1b77fe810eb5704
+  firmware/fx2/fx2lib-master/lib/gpif.c: d3c2da9571e70346ab1a29edc4757b364805775f825bd2a7237d9d8dd296f9a0
+  firmware/fx2/fx2lib-master/lib/i2c.c: 5a2e338fe3273b8b7be5eb43e6b41e1e779f2b450a039c9c62f9f888e62c747a
+  firmware/fx2/fx2lib-master/lib/interrupts/ep0ack_isr.c: 02f2e8cb9752d2c76481d873a939f166efd8202fab73a9422f2f753d1e3a82fe
+  firmware/fx2/fx2lib-master/lib/interrupts/ep0in_isr.c: 3b35df111fdcd295ef1c4ba94df3169846ec1bad0c4bca468e5a241c2e7cc929
+  firmware/fx2/fx2lib-master/lib/interrupts/ep0out_isr.c: 8928e90547ba40b2ce2ba306a3839c8fb95287f507c1a43a5dd8dd1d3947fcf7
+  firmware/fx2/fx2lib-master/lib/interrupts/ep0ping_isr.c: 4fb8c7b2f7ea170d82ef1fa2287533c8b274417685188da9c14ec7a1d04ec207
+  firmware/fx2/fx2lib-master/lib/interrupts/ep1in_isr.c: f3935be1d687bb160896c01a379284bb2987ebc2fccc010ce0fd68595b321d9c
+  firmware/fx2/fx2lib-master/lib/interrupts/ep1out_isr.c: adfa0cfbc2384c19f242ecf698e1af3540ad815b414ffa72cc33cc228123b624
+  firmware/fx2/fx2lib-master/lib/interrupts/ep1ping_isr.c: 8a9706d1bffa914280dd1527400a5db813a820740d849b9f223493f08f14aaab
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2_isr.c: 3d91a462e34860b417e4e9dabae7374247762fc5993fd12c023ca19131342e22
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2ef_isr.c: dd0a33aec2a24c2ef8b4c8253068b0dadd7234924c838babcc1056c5141abe9b
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2ff_isr.c: 164c510d963994e522eee6039dfed4cc1b54996694a9f6077844c4b7f9c2c559
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2isoerr_isr.c: 79256723e9f1377fb5386a793191c02b670a8f84cf8a9662aa34dde7c82cc899
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2pf_isr.c: bb01a254f69237d9c1eee4182549d135039fd540a5bbac6c200b9fe2fa0139f4
+  firmware/fx2/fx2lib-master/lib/interrupts/ep2ping_isr.c: b488346d85f23b27c561c2b6707b18060070844318d4f725a93b580caf34b1e0
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4_isr.c: d3cf38ac2857c842b31d9e6625402b96d92c8348e1885c27890075913d9b6598
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4ef_isr.c: 170190fa7bad439da051a429029d2ed1b55478840ab9f03c088a1e8b8a6862cb
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4ff_isr.c: f62647c5905aec3aa7d2db4ab5cab13df678448e555a52f2b1ec1862203592e7
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4isoerr_isr.c: 50b464a396558deafab0f59685033f96686a3215082630fe4b750c825e91a6b4
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4pf_isr.c: f2a3d8de802efa2b31ac34c0ee6b256a55519acb9972384c110112c2958a27c0
+  firmware/fx2/fx2lib-master/lib/interrupts/ep4ping_isr.c: d502ed2c703dd877de565ddf621f4ca68162e8969d2ea995f939bbe16cea01fa
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6_isr.c: 3808c12caa33e5e14a9816587aa83ddebd63797093881e39299785682ae2c737
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6ef_isr.c: 55fc7f55648f815ec510e45cc4e23a4a2af8a49ec71f772135a22783943269f1
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6ff_isr.c: 7f80e982f924ef5fd70db6e073ce2a4b3076c3113d036d706323af90c0c91372
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6isoerr_isr.c: c85a7fd2cbe60f70bf9a37f666b04b9b4f5ca221d1becafbefab23b3ba316545
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6pf_isr.c: 9295b56fae7f576e8d11212881131023f5b5dd306d2a2b3c1e3223330a4e49ed
+  firmware/fx2/fx2lib-master/lib/interrupts/ep6ping_isr.c: e4b67a9907bcc6b7dea78b09c7e61ee5529b5b7e6e3dd808e54c7d2a8f5bb6a0
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8_isr.c: 148286e0cfee74249eaf5fa286e044d2299c7c965ba4c377f0dc2ee5c6f7eeb6
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8ef_isr.c: e3d52529c2824ef97bb396397c422cba6cde6b7bbd026b0b66bff6257cbe8679
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8ff_isr.c: 6b6c671f8f1f4a7e20432c4f04a3d6cc35d34988077cbde1ef5a8a543af3b798
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8isoerr_isr.c: 54f53d5a73d541a0b2272844e6b7d99733e125a484a75057d69ac5e1e838fac3
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8pf_isr.c: 8e145a6c6a4d3dd955eb82b9d6e459e892c1b4724f4d9d315a9ad49b4f9aaad0
+  firmware/fx2/fx2lib-master/lib/interrupts/ep8ping_isr.c: 9f3907d47f7cb0e88e01e968056850447bbb0c8925b08f0b2061eaf8335ffbc2
+  firmware/fx2/fx2lib-master/lib/interrupts/errlimit_isr.c: b19459b027491704e741eeddbe4dc802ab7bdeeb4295277baf511d38fcf3f6b2
+  firmware/fx2/fx2lib-master/lib/interrupts/gpifdone_isr.c: 1a15c3fa9a9e05e50669ea8a8fddf303b6ed28786efbfe11eb15a8a690bdfb1c
+  firmware/fx2/fx2lib-master/lib/interrupts/gpifwf_isr.c: a532a9f4fb4d851e2237639f0caa59c9ab760411c14acfaa1b8da28ad61586f7
+  firmware/fx2/fx2lib-master/lib/interrupts/hispeed_isr.c: 6a8b2c03eb7d9ae54eadabef121f13bef7a7d8af19d7c931799805c6f83a0ddf
+  firmware/fx2/fx2lib-master/lib/interrupts/ibn_isr.c: 422c262c79fa2b01938107cebeeef0ac95e8849f429100c0af5a3a17ddb33130
+  firmware/fx2/fx2lib-master/lib/interrupts/sof_isr.c: cf5ed922e69a7d5faa6134088a2666ee2bd0e77910230af91d71b0a1588b36f7
+  firmware/fx2/fx2lib-master/lib/interrupts/spare_isr.c: 47b125c45b62ac3019b0464369c69eb3ed97719831a1f8b5af2fd7c98e18f040
+  firmware/fx2/fx2lib-master/lib/interrupts/sudav_isr.c: 77702c381ddf547b1ff7910a714846838003c939e0b289cfa622af375840962e
+  firmware/fx2/fx2lib-master/lib/interrupts/suspend_isr.c: d630e2ea6e0b90efde8da28b80618c4a8721780c8ca19e9ec9921cf103cb1acb
+  firmware/fx2/fx2lib-master/lib/interrupts/sutok_isr.c: 077ea76939df985d721017480114ad57d11d04652cc1afd676163d83e1938d82
+  firmware/fx2/fx2lib-master/lib/interrupts/usbreset_isr.c: ecf6e50c67bfd67400058f4b31b6da40c9ca6e958659cb302be938a0e932b3a3
+  firmware/fx2/fx2lib-master/lib/serial.c: 1463eed5716826aac2efac490e58b035ce76a08957c0226d4513aecbf16704bd
+  firmware/fx2/fx2lib-master/lib/setupdat.c: 8656eb1621e5b86768c68dd5489129021dced177c3de02480b3fb9c0d5d28502
+  firmware/fx2/fx2lib-master/lib/usbav.a51: 4906ac24ddc442a6e0bca5441f15ec09e0e42fbf4dc5edf53a8c7884026b50cd

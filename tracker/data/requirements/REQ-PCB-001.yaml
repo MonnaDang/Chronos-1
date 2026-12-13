@@ -1,0 +1,22 @@
+id: REQ-PCB-001
+type: requirement
+title: Release PCB verification
+state: pending
+category: manufacturing
+requirements: []
+subsystems:
+- PWR
+- EXC
+- AFE
+- DAQ
+- CLK
+- FPGA
+- USB
+sources:
+- hardware/kicad/Chronos-1.kicad_pcb
+criteria: Resolve unconnected items and schematic parity issues. Review ERC and DRC
+  findings and document any approved waivers.
+result: No evidence yet.
+revision: R0P3
+configuration: TBD
+evidence: []

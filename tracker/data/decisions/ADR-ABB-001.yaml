@@ -1,0 +1,11 @@
+id: ADR-ABB-001
+type: decision
+title: Adopt the auto-balancing bridge
+state: in_progress
+sources:
+- hardware/kicad/Changelist.txt
+- hardware/kicad/03_ABB_TIA_Functional_Diagram.kicad_sch
+related:
+- SIM-ABB-001
+result: R0P1 changed from series-resistor V/I measurement to ABB. R0P3 carries that
+  architecture. The full design trade-off and sign-off record are TBD.

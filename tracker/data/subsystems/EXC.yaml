@@ -1,0 +1,45 @@
+id: EXC
+type: subsystem
+title: Excitation
+blocks:
+- id: EXC-DDS-001
+  title: AD9851 DDS
+- id: EXC-LPF-001
+  title: Reconstruction filter
+- id: EXC-DRV-001
+  title: Driver and programmable source resistance
+depends_on:
+- PWR
+- CLK
+sources:
+- docs/subsystems/EXC.md
+- hardware/kicad/07_DSS_and_ADC_Acquisition.kicad_sch
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: in_progress
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: unknown
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

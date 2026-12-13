@@ -1,0 +1,267 @@
+(footprint "EBAZ4205_J7_Mate_Top_Cable"
+    (version 20260206)
+    (generator "pcbnew")
+    (layer "F.Cu")
+    (descr "EBAZ J7 mating positions from legacy PCB; confirm gender and hardware.")
+    (property "Reference" "J201"
+        (at 0 -3 0)
+        (layer "F.SilkS")
+        (uuid "d3a55336-d614-4c12-a9e8-c06a905104d1")
+        (effects
+            (font
+                (size 0.7 0.7)
+                (thickness 0.12)
+            )
+            (justify)
+        )
+    )
+    (property "Value" "EBAZ J7 UART"
+        (at 0 3 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "773a4bde-060e-4a47-a01d-489d02f37b46")
+        (effects
+            (font
+                (size 1 1)
+                (thickness 0.15)
+            )
+            (justify)
+        )
+    )
+    (property "Datasheet" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "c2da1220-7729-46af-9de4-729dce2ffdfb")
+        (effects
+            (font
+                (size 1.27 1.27)
+            )
+        )
+    )
+    (property "Description" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "c4b256d4-5e65-44c0-902c-24ad2a8d616c")
+        (effects
+            (font
+                (size 1.27 1.27)
+            )
+        )
+    )
+    (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "5031f033-9639-4a44-b1fd-011b29f23036")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Stock_Checked" "2026-11-08"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "b7ae306e-0612-4fb8-a645-5827ecf4c3ee")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "ThegioiIC" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "63f3f26b-34ab-4588-814f-115a2cbde879")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "ThegioiIC_URL" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "36733773-0ade-40b6-9b8d-b88f488a92ab")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Stock_Observed" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "cb45bae2-2db7-4421-bec2-16e4fd0b81e2")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Unit_Price_VND" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "131dd95e-eccf-4df5-ae0c-fc827ffef239")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Minimum_Order" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "d7836768-3009-4d66-bc83-9405f8cb5e5f")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Order_Multiple" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "51c3a4b5-5013-4701-a74e-1f3b9d74c30a")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Chosen_Distributor" ""
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "349e1134-a2a0-47ed-b880-836b3e623ec3")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "ThegioiIC_Candidate_URL" "https://www.thegioiic.com/hang-rao-cai-don-2-54mm-4-chan-1-hang-cao-11-8mm-xuyen-lo"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "55cd374d-6758-42cc-a20c-c494743de609")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "ThegioiIC_Candidate" "IC19196"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "f9dd2f53-85b7-4cf0-b87e-0dcfa0f6fe1f")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Source_Status" "Mechanical selection required"
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "faf9b8f7-4728-4be1-b7f9-5719124b546b")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property "Source_Qualification" "Stocked 1x4, 2.54mm female socket is a candidate. Confirm auxiliary-header gender and required stack height before selection."
+        (at 0 0 0)
+        (layer "F.Fab")
+        (hide yes)
+        (uuid "ad8624e8-3ab8-4ac2-8285-c023383c0c5a")
+        (effects
+            (font
+                (size 1.27 1.27)
+                (thickness 0.15)
+            )
+        )
+    )
+    (property ki_fp_filters "Connector*:*_1x??_*")
+    (attr through_hole)
+    (duplicate_pad_numbers_are_jumpers no)
+    (fp_rect
+        (start -9.15 -1.5)
+        (end 1.499997 1.50001)
+        (stroke
+            (width 0.15)
+            (type default)
+        )
+        (fill no)
+        (layer "F.SilkS")
+        (uuid "69cd1911-97a4-4649-ac42-1a4f107e76f0")
+    )
+    (fp_rect
+        (start -9.4 -1.75)
+        (end 1.749997 1.75001)
+        (stroke
+            (width 0.05)
+            (type default)
+        )
+        (fill no)
+        (layer "F.CrtYd")
+        (uuid "e4317c41-d033-44dd-9d2e-55b139790a90")
+    )
+    (pad "1" thru_hole rect
+        (at -0.000003 0.00001)
+        (size 1.6 1.6)
+        (drill 1)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "e008f6d3-ca07-49a2-a70a-6a034fc8ff3d")
+    )
+    (pad "2" thru_hole circle
+        (at -2.55 0)
+        (size 1.6 1.6)
+        (drill 1)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "f1dc743a-cafb-4f7b-88c9-b03e10e3ead3")
+    )
+    (pad "3" thru_hole circle
+        (at -5.1 0)
+        (size 1.6 1.6)
+        (drill 1)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "07a9846b-cd74-4c7d-92d6-f473b71f5c24")
+    )
+    (pad "4" thru_hole circle
+        (at -7.65 0)
+        (size 1.6 1.6)
+        (drill 1)
+        (layers "*.Cu" "*.Mask")
+        (remove_unused_layers no)
+        (uuid "d768df89-a66e-464d-95a3-01e661a1e358")
+    )
+    (embedded_fonts no)
+)

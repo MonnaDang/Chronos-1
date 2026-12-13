@@ -1,0 +1,1032 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T20:28:41",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Barrel_Jack_Switch]",
+                            "pos": {
+                                "x": 0.2921,
+                                "y": 0.4826
+                            },
+                            "uuid": "8a44e9cd-3a63-4855-b431-d507a88a5eea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U18 [LM1086IS-ADJ]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 1.2573
+                            },
+                            "uuid": "7050c74a-7311-49f2-a6d4-1e3ee4bf83b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U19 [LM1086IS-ADJ]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 1.5875
+                            },
+                            "uuid": "2bf189e9-3a39-4b16-9b74-652579edeb4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.5207
+                            },
+                            "uuid": "22d85dd0-0d2f-4582-b08d-d2df353356d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol TP5 [TestPoint]",
+                            "pos": {
+                                "x": 0.7747,
+                                "y": 1.2573
+                            },
+                            "uuid": "7134afff-8da6-4744-9449-bc75c5de600a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol TP6 [TestPoint]",
+                            "pos": {
+                                "x": 0.7747,
+                                "y": 1.5875
+                            },
+                            "uuid": "41f61cc2-5d82-46de-84d4-5f06c1bdb829"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol C122 [C_Polarized]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.4097
+                            },
+                            "uuid": "4610dac1-13f4-41a9-a9ee-907033b672fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U23 [TPS5430DDAR]",
+                            "pos": {
+                                "x": 1.7145,
+                                "y": 0.4699
+                            },
+                            "uuid": "cbddf23e-fcd4-4598-80c4-c3fccd066271"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U24 [TPS5430DDAR]",
+                            "pos": {
+                                "x": 1.7145,
+                                "y": 0.8509
+                            },
+                            "uuid": "bc14158b-86fc-46a5-84f3-2667cc9faa16"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D13 [D_Schottky]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 1.5748
+                            },
+                            "uuid": "abfd2207-be4b-4c6b-adaa-0254c38be280"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol C123 [C_Polarized]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 1.4097
+                            },
+                            "uuid": "4938c056-cc36-42c8-934e-4dffcbb0c229"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D11 [D_Schottky]",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.5207
+                            },
+                            "uuid": "41b69d1b-5f76-4117-9c3e-499d15bd6d3c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D12 [D_Schottky]",
+                            "pos": {
+                                "x": 1.9431,
+                                "y": 0.9017
+                            },
+                            "uuid": "b2159d5f-eb0f-4f7d-90e2-a410536205f1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol C120 [C_Polarized]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.5207
+                            },
+                            "uuid": "f5f58e4c-6a20-4130-af8e-ab5bbad83c7c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol C121 [C_Polarized]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 0.9017
+                            },
+                            "uuid": "edfa3714-3836-4bde-9164-73fc322a2122"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol TP8 [TestPoint]",
+                            "pos": {
+                                "x": 2.1209,
+                                "y": 1.1303
+                            },
+                            "uuid": "b70c672c-462a-45ca-b7f5-ec07929adef0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D14 [D_Schottky]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.4097
+                            },
+                            "uuid": "b3545866-4c8f-4317-bfad-0b047432c53b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol TP7 [TestPoint]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 0.4699
+                            },
+                            "uuid": "c93dd75a-a95a-4301-bae1-0dd08e93571d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U10 [TXS0108EPW]",
+                            "pos": {
+                                "x": 0.4318,
+                                "y": 1.6764
+                            },
+                            "uuid": "f94c9279-196e-4a69-8c12-7e6fd588b250"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [AD9226_LQFP48]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 0.9652
+                            },
+                            "uuid": "be516ab2-ce8d-4dce-a82a-b7bcb911c131"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol Y2 [SG-8002CA]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 1.8288
+                            },
+                            "uuid": "567d63a9-34a8-42cf-a3e1-3e4f8de81c70"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [AD9851]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.651
+                            },
+                            "uuid": "4e32c24a-9bbc-4a3c-a38f-6443fa7bf114"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [AD9226_LQFP48]",
+                            "pos": {
+                                "x": 1.5621,
+                                "y": 0.9652
+                            },
+                            "uuid": "70eb3a73-b62f-4aad-9286-1e79e57a18d9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol A1 [EBAZ4205_DATA]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.5461
+                            },
+                            "uuid": "c81937da-2515-454a-8922-7eb4b0d2baef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol A1 [EBAZ4205_DATA]",
+                            "pos": {
+                                "x": 2.4257,
+                                "y": 1.0033
+                            },
+                            "uuid": "a326d67c-dc51-490a-9ba3-edd026cf952c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol K4 [G6S-2-DC5]",
+                            "pos": {
+                                "x": 0.4953,
+                                "y": 0.6604
+                            },
+                            "uuid": "7ac0fcfe-b0ac-489e-84b5-9ea6f6984776"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_Coaxial]",
+                            "pos": {
+                                "x": 0.7112,
+                                "y": 0.4572
+                            },
+                            "uuid": "2e875c09-ba35-45b1-bda2-9cc657a25697"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [AD8009AR]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 1.4732
+                            },
+                            "uuid": "e639387a-695c-48e5-ad38-ef64fdbb8c65"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [Conn_Coaxial]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.4572
+                            },
+                            "uuid": "d64bc4b8-87af-4dcb-a189-21f7292a7ba6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol K5 [G6S-2-DC5]",
+                            "pos": {
+                                "x": 1.2446,
+                                "y": 0.6604
+                            },
+                            "uuid": "1a1b39b2-bd9a-4a55-ad39-9f0b5bb38e9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [AD8009AR]",
+                            "pos": {
+                                "x": 1.2827,
+                                "y": 1.4732
+                            },
+                            "uuid": "bb00cb7c-a957-458b-bbd4-0dd50d6ef60c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U26 [AD8009AR]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 0.9652
+                            },
+                            "uuid": "189a628b-f967-4832-a176-99aa057fd216"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [AD8009AR]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 1.143
+                            },
+                            "uuid": "e8bb8739-6d13-494f-93b3-fab41a8b10a9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol K1 [G6S-2-DC5]",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.6604
+                            },
+                            "uuid": "914165d8-ce11-4bcf-be5a-5354768bafca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_Push]",
+                            "pos": {
+                                "x": 0.3048,
+                                "y": 0.8636
+                            },
+                            "uuid": "89127207-0bdc-4938-8765-61b0590461a8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [CAT24C128]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 1.3335
+                            },
+                            "uuid": "aca64344-6a45-4687-b8c1-d8307901f091"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [USB_B]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.9779
+                            },
+                            "uuid": "3a0dea50-64dd-4ff1-a790-1bfc7fb37285"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D9 [LED]",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 0.9271
+                            },
+                            "uuid": "80a01df3-a0f2-482c-bae1-de71e7861f77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U15 [PCF8574AT]",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 1.8034
+                            },
+                            "uuid": "4456eafd-2bc6-4586-ac45-58bd0cf0cea3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol Y1 [Crystal]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 0.5842
+                            },
+                            "uuid": "be072e50-8bc1-49a0-9fcb-791018c8988b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U8 [CY7C68013A-56PVX]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 0.9017
+                            },
+                            "uuid": "21598fd4-b34f-4306-b3d8-b80f0cefdc95"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol J202 [Conn_01x04]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 1.6764
+                            },
+                            "uuid": "f0bc0529-aedc-4f85-a79e-447da67310f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D4 [LED]",
+                            "pos": {
+                                "x": 1.4605,
+                                "y": 1.3589
+                            },
+                            "uuid": "a1f60638-20d4-45a9-8f5a-6fe487410244"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol D5 [LED]",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 1.3589
+                            },
+                            "uuid": "6f882a83-8fc4-4749-963a-2221dd8c9c1b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U9 [SN74LVC244APW]",
+                            "pos": {
+                                "x": 2.0574,
+                                "y": 1.0287
+                            },
+                            "uuid": "1032b135-2dfa-45b0-b22f-321426660f10"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol A1 [EBAZ4205_DATA]",
+                            "pos": {
+                                "x": 2.1717,
+                                "y": 1.4605
+                            },
+                            "uuid": "4c74a8d6-a36f-45c0-ab73-636e9a703700"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [AD9851]",
+                            "pos": {
+                                "x": 0.5842,
+                                "y": 0.4445
+                            },
+                            "uuid": "a99db9f5-c564-4c55-9181-eb908b854098"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U11 [AD8138ARZ]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 0.9144
+                            },
+                            "uuid": "e9e51016-829e-4000-9862-73a1f76f0545"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U12 [AD8138ARZ]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 1.4351
+                            },
+                            "uuid": "c4e2ff02-9aab-4c9a-b768-c12a0f4d3ee0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U13 [TL431LP]",
+                            "pos": {
+                                "x": 0.8255,
+                                "y": 1.7907
+                            },
+                            "uuid": "f72ce085-3769-4039-9968-25d4e0425870"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L]",
+                            "pos": {
+                                "x": 1.2446,
+                                "y": 0.4064
+                            },
+                            "uuid": "1e116e98-8920-4d58-9cee-134b949ba71f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [AD9226_LQFP48]",
+                            "pos": {
+                                "x": 1.27,
+                                "y": 1.5113
+                            },
+                            "uuid": "6027d091-dcd5-4a3d-b42b-64330af16929"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [AD9226_LQFP48]",
+                            "pos": {
+                                "x": 1.2827,
+                                "y": 0.9906
+                            },
+                            "uuid": "f06ad38b-efa4-4874-8d3c-fc4d5d49c23d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol L2 [L]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 0.4064
+                            },
+                            "uuid": "92a4011a-1fc9-4608-8bcf-c0d957ca85e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol L3 [L]",
+                            "pos": {
+                                "x": 1.5367,
+                                "y": 0.4064
+                            },
+                            "uuid": "f15e6f50-e6c9-41c1-86d4-ed6d612b86c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U14 [AD8009AR]",
+                            "pos": {
+                                "x": 2.0447,
+                                "y": 0.4318
+                            },
+                            "uuid": "6d76f69e-867b-43da-987f-368dfe7bb751"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.1938
+                            },
+                            "uuid": "0e720f1b-4735-4d0a-acbb-bd6ee3d9f0c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.2827
+                            },
+                            "uuid": "201e260e-4a64-4012-b19e-08b11ae9ded5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.3716
+                            },
+                            "uuid": "fc85fb3a-1de9-417c-ae0f-c01b1b9ada5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.2733,
+                                "y": 0.8382
+                            },
+                            "uuid": "7db294fc-4772-41f3-a3b0-c76a55207792"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U17 [ULN2003A]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 1.3081
+                            },
+                            "uuid": "00119b64-c852-45d7-aab4-010c39555703"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.6416,
+                                "y": 0.7239
+                            },
+                            "uuid": "f960eadf-7b1b-4581-b249-cda94773aa67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.6416,
+                                "y": 0.8128
+                            },
+                            "uuid": "a71895d9-f957-4eb4-9e89-01f690ea0958"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'FrequencyAnalyzer_Parts'",
+                    "items": [
+                        {
+                            "description": "Symbol U16 [74HC04]",
+                            "pos": {
+                                "x": 2.6416,
+                                "y": 0.9017
+                            },
+                            "uuid": "d14f8b35-46b8-4fff-92ba-5cd5b70d68be"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        },
+        {
+            "path": "/Chronos-1 Block Diagram/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/e1724664-6d2a-4760-a128-8f6d33d5b2c4",
+            "violations": []
+        },
+        {
+            "path": "/ABB and TIA Functional Diagram/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/0e17ffe6-92a1-4b99-b5eb-fd286d972705",
+            "violations": []
+        },
+        {
+            "path": "/Power Supply/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/596b27cd-095b-45a2-b290-6f70f5585edd",
+            "violations": []
+        },
+        {
+            "path": "/FX2 and FPGA/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/135a0d5f-b05e-4973-8323-fe4195ceb291",
+            "violations": []
+        },
+        {
+            "path": "/ADC and DDS Digital and Power/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/76b5e3d3-b5c5-4ffc-858c-6a258907f8f3",
+            "violations": []
+        },
+        {
+            "path": "/DSS and ADC acquisition/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/73b9a35d-66a5-4aa9-bca8-b8041603e3e1",
+            "violations": []
+        },
+        {
+            "path": "/ADC front-end/",
+            "uuid_path": "/e49199aa-6a45-4722-9a2b-ac6f8a406832/a2f3686c-7048-4682-8746-efd1079c013c",
+            "violations": []
+        }
+    ],
+    "source": "Chronos-1.kicad_sch"
+}

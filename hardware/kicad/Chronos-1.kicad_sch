@@ -1,0 +1,345 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e49199aa-6a45-4722-9a2b-ac6f8a406832")
+	(paper "A4")
+	(title_block
+		(title "Chronos-1")
+		(rev "0.3")
+		(company "C&T Hobbyist")
+	)
+	(lib_symbols)
+	(text "Chronos-1 Overview"
+		(exclude_from_sim no)
+		(at 148.59 25.4 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+				(bold yes)
+			)
+		)
+		(uuid "213de50c-aa2a-462f-a9cc-b62ba70ac91e")
+	)
+	(sheet
+		(at 157.48 45.72)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e17ffe6-92a1-4b99-b5eb-fd286d972705")
+		(property "Sheetname" "ABB and TIA Functional Diagram"
+			(at 157.48 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_ABB_TIA_Functional_Diagram.kicad_sch"
+			(at 157.48 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 81.28)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "135a0d5f-b05e-4973-8323-fe4195ceb291")
+		(property "Sheetname" "FX2 and FPGA"
+			(at 157.48 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_FX2_and_FPGA.kicad_sch"
+			(at 157.48 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 81.28)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "596b27cd-095b-45a2-b290-6f70f5585edd")
+		(property "Sheetname" "Power Supply"
+			(at 30.48 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Power_Supply.kicad_sch"
+			(at 30.48 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 116.84)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "73b9a35d-66a5-4aa9-bca8-b8041603e3e1")
+		(property "Sheetname" "DSS and ADC acquisition"
+			(at 157.48 116.078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_DSS_and_ADC_Acquisition.kicad_sch"
+			(at 157.48 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 116.84)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "76b5e3d3-b5c5-4ffc-858c-6a258907f8f3")
+		(property "Sheetname" "ADC and DDS Digital and Power"
+			(at 30.48 116.078 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_ADC_and_DDS_Digital_and_Power.kicad_sch"
+			(at 30.48 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 152.4)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a2f3686c-7048-4682-8746-efd1079c013c")
+		(property "Sheetname" "ADC front-end"
+			(at 30.48 151.638 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "08_ADC_Front_End.kicad_sch"
+			(at 30.48 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 45.72)
+		(size 109.22 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e1724664-6d2a-4760-a128-8f6d33d5b2c4")
+		(property "Sheetname" "Chronos-1 Block Diagram"
+			(at 30.48 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Chronos-1_Block_Diagram.kicad_sch"
+			(at 30.48 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Chronos-1"
+				(path "/e49199aa-6a45-4722-9a2b-ac6f8a406832"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

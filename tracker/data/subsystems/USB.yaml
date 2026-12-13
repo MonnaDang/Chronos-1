@@ -1,0 +1,44 @@
+id: USB
+type: subsystem
+title: FX2LP communication
+blocks:
+- id: USB-FX2-001
+  title: FX2LP transport
+- id: USB-GPIF-001
+  title: Parallel FIFO interface
+depends_on:
+- PWR
+- FPGA
+sources:
+- docs/subsystems/USB.md
+- hardware/kicad/05_FX2_and_FPGA.kicad_sch
+- firmware/fx2/01_MasterFIFO_LoopBack/firmware.c
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: in_progress
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: unknown
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

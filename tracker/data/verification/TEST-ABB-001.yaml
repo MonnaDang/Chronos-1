@@ -1,0 +1,22 @@
+id: TEST-ABB-001
+type: test
+title: Calibrated ABB bench sweep
+state: blocked
+category: performance
+requirements:
+- REQ-SYS-001
+subsystems:
+- AFE
+- DAQ
+- HOST
+sources:
+- docs/subsystems/AFE.md
+criteria: Sweep known standards across frequency and applicable ranges. Accuracy limits
+  TBD.
+result: Integration and fixture evidence are pending.
+revision: R0P3
+configuration: TBD
+evidence: []
+related:
+- ISS-PCB-001
+- SIM-ABB-001

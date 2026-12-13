@@ -1,7 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "FrequencyAnalyzer_Parts") (type "KiCad") (uri "${KIPRJMOD}/lib/FrequencyAnalyzer_Parts.pretty") (options "") (descr "Shared Chronos-1 project library"))
-	(lib (name "FrequencyAnalyzer_Parts") (type "KiCad") (uri "${KIPRJMOD}/lib/FrequencyAnalyzer_Parts.pretty") (options "") (descr ""))
-	(lib (name "FrequencyAnalyzer_Parts") (type "KiCad") (uri "${KIPRJMOD}/lib/FrequencyAnalyzer_Parts.pretty") (options "") (descr ""))
-	(lib (name "Thanh_FP") (type "KiCad") (uri "${KIPRJMOD}/Thanh_FP.pretty") (options "") (descr ""))
-)

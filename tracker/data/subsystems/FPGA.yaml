@@ -1,0 +1,46 @@
+id: FPGA
+type: subsystem
+title: FPGA acquisition and processing
+blocks:
+- id: FPGA-CAP-001
+  title: Parallel capture
+- id: FPGA-CTRL-001
+  title: DDS and range control
+- id: FPGA-FIFO-001
+  title: FX2 interface
+depends_on:
+- DAQ
+- CLK
+sources:
+- docs/subsystems/FPGA.md
+- hardware/kicad/05_FX2_and_FPGA.kicad_sch
+- fpga/README.md
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: pending
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: unknown
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

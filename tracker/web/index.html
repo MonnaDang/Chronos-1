@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronos-1 project tracker</title>
+<link rel="stylesheet" href="tracker.css">
+<script defer src="status.js"></script>
+<script defer src="tracker.js"></script>
+</head>
+<body>
+<main>
+<header>
+<p class="context">Chronos-1 / Project tracker</p>
+<h1>Design &amp; verification</h1>
+<p class="intro">R0P3 schematic baseline · 10 kHz–30 MHz design target</p>
+</header>
+<section aria-label="Workstream status summary" id="summary"></section>
+<section aria-labelledby="workstreams">
+<div class="toolbar">
+<h2 id="workstreams">Workstreams</h2>
+<label>Filter <select id="filter"></select></label>
+<button type="button" id="export">Export status file</button>
+</div>
+<p id="snapshot"></p>
+<p id="message" role="status"></p>
+<div id="items"></div>
+</section>
+</main>
+<template id="card">
+<article>
+<div class="title"><h3></h3><label>Status <select class="status"></select></label></div>
+<p class="finding"></p>
+<dl><dt>Next step</dt><dd class="next"></dd><dt>Evidence</dt><dd class="evidence"></dd></dl>
+<label class="note-label">Working note<textarea rows="2" placeholder="Add an update or report reference"></textarea></label>
+</article>
+</template>
+</body>
+</html>

@@ -1,0 +1,41 @@
+version: 1
+review_date: '2026-12-10'
+original_git_head: 41ecad80df34a9ffb8a21b397300ad0733ad759d
+backup:
+  workspace_relative_path: project/Impedance-Analyzer/Chronos-1-backup-20261210-201159
+  files: 18982
+  bytes: 3985332349
+moves:
+  - from: pcb/.git
+    to: .git
+    state: moved
+  - from: fx2
+    to: firmware/fx2
+    state: moved
+  - from: pcb/tracker
+    to: tracker/web
+    state: moved
+  - from: README.md
+    to: docs/references/pre-migration-overview.md
+    state: moved
+    annotation: Historical overview with relative links repaired.
+  - from: pcb
+    to: hardware/kicad
+    state: moved
+  - from: doc
+    to: docs/references
+    state: moved
+    annotation: The original collection README is now COLLECTION.md.
+retained:
+  - path: ltspice
+    reason: Preserve model, script and waveform resolution within the tool workspace.
+  - path: pcb_archive
+    reason: Preserve prior board revisions, exports and history.
+  - path: Chronos-1_R0P3.zip
+    reason: Preserve the original package under its existing name.
+cleanup:
+  - path: pcb/Chronos-1.pdf
+    state: removed
+    verified_copy: hardware/kicad/Chronos-1.pdf
+  - path: pcb
+    state: removed_empty_directory

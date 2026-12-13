@@ -1,0 +1,18 @@
+inventory_only: true
+artifacts:
+- path: Chronos-1_R0P3.zip
+  sha256: 9eb3fa87a9e1b99b5b2ac7a8d6a977ae94437729805d48d3000097508c1da42c
+  bytes: 13609041
+  compatibility: unknown
+- path: hardware/kicad/Chronos-1.pdf
+  sha256: fb74cde3498d29ea662919bb76a8a653d054932ead3921014b38f6331597aa5d
+  bytes: 1134625
+  compatibility: unknown
+- path: firmware/fx2/01_MasterFIFO_LoopBack/build/firmware.hex
+  sha256: 273b6bdc7296f399b0dd802e7aa97f726a6d5db86191510a4ec767ce9ad505c5
+  bytes: 9710
+  compatibility: unknown
+- path: firmware/fx2/01_MasterFIFO_LoopBack/build/firmware.ihx
+  sha256: 273b6bdc7296f399b0dd802e7aa97f726a6d5db86191510a4ec767ce9ad505c5
+  bytes: 9710
+  compatibility: unknown

@@ -1,4 +1,29 @@
+# KiCad local state
 *.kicad_prl
 *.lck
 .history/
 *-backups/
+
+# Local archives and reference material awaiting redistribution review
+/pcb_archive/
+/docs/references/*
+!/docs/references/README.md
+!/docs/references/pre-migration-overview.md
+/Chronos-1_R0P3.zip
+/firmware/fx2/fx2lib-master/
+
+# Generated tool output
+*.raw
+*.op.raw
+*.log
+**/build/
+*.cache/
+*.runs/
+*.hw/
+*.sim/
+__pycache__/
+.venv/
+
+# Local layout handoff and simulation workspace
+/fromThanh/
+/ltspice/

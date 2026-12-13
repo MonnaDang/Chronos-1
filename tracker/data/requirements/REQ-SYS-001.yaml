@@ -1,0 +1,22 @@
+id: REQ-SYS-001
+type: requirement
+title: Complex impedance frequency target
+state: pending
+category: performance
+requirements: []
+subsystems:
+- EXC
+- AFE
+- DAQ
+- CLK
+- FPGA
+- USB
+- HOST
+sources:
+- README.md
+criteria: Demonstrate calibrated complex impedance from 10 kHz to 30 MHz. DUT coverage,
+  uncertainty and test conditions are TBD.
+result: No evidence yet.
+revision: R0P3
+configuration: TBD
+evidence: []

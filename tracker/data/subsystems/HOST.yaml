@@ -1,0 +1,44 @@
+id: HOST
+type: subsystem
+title: Host software
+blocks:
+- id: HOST-IO-001
+  title: Device transport
+- id: HOST-CAL-001
+  title: Calibration and complex estimator
+- id: HOST-GUI-001
+  title: Measurement presentation
+depends_on:
+- USB
+- AFE
+- DAQ
+sources:
+- docs/subsystems/HOST.md
+- host/README.md
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: pending
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: not_applicable
+  simulation:
+    state: unknown
+  erc_drc:
+    state: not_applicable
+  pcb_layout:
+    state: not_applicable
+  manufacturing:
+    state: unknown
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

@@ -1,0 +1,1680 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "faf76b49-0cb6-4ce8-a024-96c4c910aee6")
+	(paper "A4")
+	(title_block
+		(title "Chronos-1")
+		(rev "0.3")
+		(company "C&T Hobbyist")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 59.055 114.935) (xy 69.215 114.935) (xy 69.215 117.475) (xy 59.055 117.475) (xy 59.055 114.935)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "06cb4d8b-7211-4f3c-ac18-916ed218b636")
+	)
+	(polyline
+		(pts
+			(xy 71.755 104.14) (xy 88.265 104.14) (xy 88.265 107.95) (xy 111.76 107.95)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "13bbac69-5c04-4eb8-a25a-ea8197a571ea")
+	)
+	(polyline
+		(pts
+			(xy 82.27 190.535) (xy 83.82 189.865) (xy 82.27 189.195)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 110 71 143 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "150a865b-bc9a-472a-a4c3-421942364724")
+	)
+	(polyline
+		(pts
+			(xy 80.96 103.82) (xy 81.6 103.82) (xy 81.6 104.46) (xy 80.96 104.46) (xy 80.96 103.82)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "18b895c8-56c3-4d7e-a1f2-7a6629eab16a")
+	)
+	(polyline
+		(pts
+			(xy 59.055 108.585) (xy 69.215 108.585) (xy 69.215 111.125) (xy 59.055 111.125) (xy 59.055 108.585)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1ca5814f-4e6e-4797-a6dd-0e40a05a1eb3")
+	)
+	(polyline
+		(pts
+			(xy 231.42 46.32) (xy 229.87 46.99) (xy 231.42 47.66)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1e7f8ec0-573b-499f-82b5-414bb77450e4")
+	)
+	(polyline
+		(pts
+			(xy 110.21 118.78) (xy 111.76 118.11) (xy 110.21 117.44)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2818c925-8bf7-46a9-bc13-54e907e0cfe3")
+	)
+	(polyline
+		(pts
+			(xy 59.055 109.855) (xy 48.895 109.855) (xy 48.895 106.68) (xy 55.88 106.68)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2e949b5f-c533-4b27-b5f8-e064ce7d1807")
+	)
+	(polyline
+		(pts
+			(xy 54.33 102.905) (xy 55.88 102.235) (xy 54.33 101.565)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3dd7c153-ddc3-4794-ad6e-a68e253f09eb")
+	)
+	(polyline
+		(pts
+			(xy 15.24 85.09) (xy 156.845 85.09) (xy 156.845 139.065) (xy 15.24 139.065) (xy 15.24 85.09)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 137 163 199 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3e725b88-eefd-4854-a8c3-b89c41801979")
+	)
+	(polyline
+		(pts
+			(xy 59.055 116.205) (xy 48.895 116.205) (xy 48.895 121.285) (xy 55.88 121.285)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4dd2690f-d49b-4462-b93d-e4422f22fddf")
+	)
+	(polyline
+		(pts
+			(xy 138.15 190.535) (xy 139.7 189.865) (xy 138.15 189.195)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 157 62 73 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50d14880-f843-4eae-9ffa-f13ba8ca9cb9")
+	)
+	(polyline
+		(pts
+			(xy 69.57 58.455) (xy 71.12 57.785) (xy 69.57 57.115)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "52951aef-7ad4-4dad-b53d-c4e240ce293f")
+	)
+	(polyline
+		(pts
+			(xy 54.33 126.4) (xy 55.88 125.73) (xy 54.33 125.06)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "52a59458-52ed-42d7-8431-7fef8e73bf16")
+	)
+	(polyline
+		(pts
+			(xy 111.76 100.965) (xy 151.765 100.965) (xy 151.765 125.095) (xy 111.76 125.095) (xy 111.76 100.965)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "57a50838-080b-4d86-a6ab-0947fcd58917")
+	)
+	(polyline
+		(pts
+			(xy 116.56 58.455) (xy 118.11 57.785) (xy 116.56 57.115)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5d2efdc0-7a3d-4cca-9126-9e6bf4c5cfb7")
+	)
+	(polyline
+		(pts
+			(xy 191.135 40.005) (xy 229.87 40.005) (xy 229.87 54.61) (xy 191.135 54.61) (xy 191.135 40.005)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5d6bf434-b910-4600-b70d-20c892073e87")
+	)
+	(polyline
+		(pts
+			(xy 170.145 53.695) (xy 170.815 55.245) (xy 171.485 53.695)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "63839c2c-be30-4660-8fcb-53765ba6d9f8")
+	)
+	(polyline
+		(pts
+			(xy 15.24 33.02) (xy 285.115 33.02) (xy 285.115 80.01) (xy 15.24 80.01) (xy 15.24 33.02)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 88 158 154 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "66078f00-c794-4939-8a53-0c0d8acb5a61")
+	)
+	(polyline
+		(pts
+			(xy 271.5 60.995) (xy 273.05 60.325) (xy 271.5 59.655)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "681a75d8-e674-46cb-9c41-638d386ced90")
+	)
+	(polyline
+		(pts
+			(xy 173.355 57.785) (xy 173.2306 58.5699) (xy 172.8699 59.278) (xy 172.308 59.8399) (xy 171.5999 60.2006)
+			(xy 170.815 60.325) (xy 170.0301 60.2006) (xy 169.322 59.8399) (xy 168.7601 59.278) (xy 168.3994 58.5699)
+			(xy 168.275 57.785) (xy 168.3994 57.0001) (xy 168.7601 56.292) (xy 169.322 55.7301) (xy 170.0301 55.3694)
+			(xy 170.815 55.245) (xy 171.5999 55.3694) (xy 172.308 55.7301) (xy 172.8699 56.292) (xy 173.2306 57.0001)
+			(xy 173.355 57.785)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "69b18737-47ff-4855-b9fa-d589def90625")
+	)
+	(polyline
+		(pts
+			(xy 81.28 123.19) (xy 81.28 116.205) (xy 69.215 116.205)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6f24b80b-b260-4212-9ab6-7d2ec0dc5a7c")
+	)
+	(polyline
+		(pts
+			(xy 114.655 190.535) (xy 116.205 189.865) (xy 114.655 189.195)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 42 92 164 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "71902912-1bc9-4a8d-b020-61d5800aac63")
+	)
+	(polyline
+		(pts
+			(xy 191.135 46.99) (xy 170.815 46.99) (xy 170.815 55.245)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7e1c9830-16b6-495d-beda-b00bd4494ec9")
+	)
+	(polyline
+		(pts
+			(xy 166.725 58.455) (xy 168.275 57.785) (xy 166.725 57.115)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "82fbdc8d-df17-4946-8fe2-304239993c7e")
+	)
+	(polyline
+		(pts
+			(xy 232.725 60.005) (xy 233.365 60.005) (xy 233.365 60.645) (xy 232.725 60.645) (xy 232.725 60.005)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "844cd96b-25b0-4dc8-81db-fb390b50635b")
+	)
+	(polyline
+		(pts
+			(xy 48.895 109.855) (xy 43.815 109.855) (xy 43.815 111.125)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "84b31e5e-fdcf-4c06-9d66-ce27c0931d2e")
+	)
+	(polyline
+		(pts
+			(xy 71.755 123.19) (xy 88.265 123.19) (xy 88.265 118.11) (xy 111.76 118.11)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "86ee70b1-3290-45b5-a71c-42618ffe2cde")
+	)
+	(polyline
+		(pts
+			(xy 80.96 122.87) (xy 81.6 122.87) (xy 81.6 123.51) (xy 80.96 123.51) (xy 80.96 122.87)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8ac36383-f48a-4af5-914d-cdc2d50ca54b")
+	)
+	(polyline
+		(pts
+			(xy 179.425 121.32) (xy 180.975 120.65) (xy 179.425 119.98)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "900498ea-ec3a-487c-b9e6-1b11ac4f50a5")
+	)
+	(polyline
+		(pts
+			(xy 191.77 62.23) (xy 184.785 62.23) (xy 184.785 67.31)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "93480f29-cb35-406b-92f0-0ed063c2157f")
+	)
+	(polyline
+		(pts
+			(xy 110.21 108.62) (xy 111.76 107.95) (xy 110.21 107.28)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9d02bdb4-9ec0-410f-bd03-19871c425af6")
+	)
+	(polyline
+		(pts
+			(xy 55.88 99.06) (xy 71.755 104.14) (xy 55.88 109.22) (xy 55.88 99.06)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a416d6a7-5412-46bf-b753-8441f3803ae9")
+	)
+	(polyline
+		(pts
+			(xy 81.28 104.14) (xy 81.28 109.855) (xy 69.215 109.855)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a6f53a87-ab5e-4b6d-8587-60b42a7244d6")
+	)
+	(polyline
+		(pts
+			(xy 230.225 107.985) (xy 231.775 107.315) (xy 230.225 106.645)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a97fc9b6-c6b6-4ac6-88dc-0cdd29ab9eb9")
+	)
+	(polyline
+		(pts
+			(xy 191.77 55.245) (xy 208.28 60.325) (xy 191.77 65.405) (xy 191.77 55.245)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a9ffa1e9-9841-41fa-bf49-945c101b8aca")
+	)
+	(polyline
+		(pts
+			(xy 71.12 48.895) (xy 104.775 48.895) (xy 104.775 67.945) (xy 71.12 67.945) (xy 71.12 48.895)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ac42d818-f14a-4ccd-8abd-bed6e3c13f94")
+	)
+	(polyline
+		(pts
+			(xy 53.695 190.535) (xy 55.245 189.865) (xy 53.695 189.195)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b0a606a9-73a5-412d-b8ab-05faebc60cc2")
+	)
+	(polyline
+		(pts
+			(xy 231.775 99.695) (xy 280.035 99.695) (xy 280.035 125.095) (xy 231.775 125.095) (xy 231.775 99.695)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b616ee99-9f96-423e-909e-7acc0ea83863")
+	)
+	(polyline
+		(pts
+			(xy 180.975 111.76) (xy 219.075 111.76) (xy 219.075 128.905) (xy 180.975 128.905) (xy 180.975 111.76)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bc10d044-a250-4ed2-a066-e0c4f252600f")
+	)
+	(polyline
+		(pts
+			(xy 163.195 85.09) (xy 285.115 85.09) (xy 285.115 139.065) (xy 163.195 139.065) (xy 163.195 85.09)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 137 163 199 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bc19d3ce-bcf8-4776-a77a-46b27df40685")
+	)
+	(polyline
+		(pts
+			(xy 15.24 141.605) (xy 285.115 141.605) (xy 285.115 165.1) (xy 15.24 165.1) (xy 15.24 141.605)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 137 158 112 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bea7bc86-a07d-49cb-beab-65701564a7a7")
+	)
+	(polyline
+		(pts
+			(xy 43.815 114.935) (xy 43.815 116.205) (xy 48.895 116.205)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bec86f4b-5d75-4ed8-b333-372a299e5ee2")
+	)
+	(polyline
+		(pts
+			(xy 110.805 57.465) (xy 111.445 57.465) (xy 111.445 58.105) (xy 110.805 58.105) (xy 110.805 57.465)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9c11f7a-b993-4b2e-ab31-c5a8f481d47b")
+	)
+	(polyline
+		(pts
+			(xy 42.545 111.125) (xy 45.085 111.125) (xy 45.085 114.935) (xy 42.545 114.935) (xy 42.545 111.125)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dbca5a9f-15df-4931-a6f6-b635a31c4177")
+	)
+	(polyline
+		(pts
+			(xy 22.58 190.535) (xy 24.13 189.865) (xy 22.58 189.195)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e5147aa1-a9d4-4fdd-a3c2-cddd4fb0756c")
+	)
+	(polyline
+		(pts
+			(xy 118.11 48.895) (xy 151.13 48.895) (xy 151.13 67.945) (xy 118.11 67.945) (xy 118.11 48.895)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e5dca80b-2296-4ed5-93a6-9c19b8929130")
+	)
+	(polyline
+		(pts
+			(xy 233.045 60.325) (xy 233.045 46.99) (xy 229.87 46.99)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ebf72e23-d5a2-4126-a491-20b9fc3e66ed")
+	)
+	(polyline
+		(pts
+			(xy 55.88 118.11) (xy 71.755 123.19) (xy 55.88 128.27) (xy 55.88 118.11)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ec2de279-7b80-4f02-a433-ceddc9a5fb79")
+	)
+	(polyline
+		(pts
+			(xy 19.685 48.895) (xy 62.23 48.895) (xy 62.23 67.945) (xy 19.685 67.945) (xy 19.685 48.895)
+		)
+		(stroke
+			(width 0.19)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fde14e63-c3c1-491a-aebb-32d35f71df84")
+	)
+	(polyline
+		(pts
+			(xy 230.225 119.415) (xy 231.775 118.745) (xy 230.225 118.075)
+		)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fdfeb70b-f290-4a93-93ab-671295e77eda")
+	)
+	(text "I_DUT(s) = V_EXC(s) / [Z_S(s) + Z_DUT(s)]"
+		(exclude_from_sim no)
+		(at 20.955 151.765 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "0411dcef-7618-4b22-a322-abd85324a88a")
+	)
+	(text "Unity gain · 301 Ω loop"
+		(exclude_from_sim no)
+		(at 200.025 122.555 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "0b240d3d-7baa-4773-bf30-cab310ad48c1")
+	)
+	(text "Signal / data"
+		(exclude_from_sim no)
+		(at 26.035 189.865 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "0b4f30cd-d4f4-484d-934f-0e26b5de46fe")
+	)
+	(text "Assumes V_L ≈ 0, settled relays and a linear ABB loop."
+		(exclude_from_sim no)
+		(at 20.955 161.29 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "0fbe51a6-1101-49fb-a291-68468e27f2bb")
+	)
+	(text "Relay-selected excitation, virtual ground and dual-channel sensing"
+		(exclude_from_sim no)
+		(at 15.24 24.13 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left)
+		)
+		(uuid "12951ca4-5d2d-4b2c-9890-6bbc7a6b3663")
+	)
+	(text "Σ"
+		(exclude_from_sim no)
+		(at 170.815 57.785 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+		)
+		(uuid "1380200c-81fd-41e5-9f92-d9c67ff1b779")
+	)
+	(text "Digital control"
+		(exclude_from_sim no)
+		(at 85.725 189.865 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "16068918-0200-4d7b-9ee3-efe7cb3cc9fb")
+	)
+	(text "V_L(s)"
+		(exclude_from_sim no)
+		(at 167.005 116.84 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "1b606a2f-c9de-4158-a681-a5979a973148")
+	)
+	(text "R_G"
+		(exclude_from_sim no)
+		(at 38.735 113.03 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+		)
+		(uuid "1e12fbfa-4479-4dbf-98f4-2633ba43ccbc")
+	)
+	(text "ADC A path"
+		(exclude_from_sim no)
+		(at 132.08 104.775 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "23422add-7595-443a-b54e-c607704c35b0")
+	)
+	(text "Z_DUT(s) ≈ −[Z_f(s) / G_D] · [ΔV_A(s) / ΔV_B(s)]"
+		(exclude_from_sim no)
+		(at 160.02 161.29 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "2426d663-55d6-4bda-860c-f527ecd91d19")
+	)
+	(text "2 × AD8009AR"
+		(exclude_from_sim no)
+		(at 34.925 97.155 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "26d8032d-df7f-4fac-84a6-15eb345d9fec")
+	)
+	(text "G6S-2-DC5"
+		(exclude_from_sim no)
+		(at 88.265 56.515 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "2c03a3d2-3a9e-4f4c-aa87-b505cf274674")
+	)
+	(text "V_L(s)"
+		(exclude_from_sim no)
+		(at 26.035 121.92 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "2cca4a30-db1b-4d79-b96c-b7332133d25b")
+	)
+	(text "V_H(s)"
+		(exclude_from_sim no)
+		(at 111.125 53.34 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "2dcd1637-9112-4a38-bf55-4995f16a0764")
+	)
+	(text "V_OUT(s) = −Z_f(s) · I_DUT(s)"
+		(exclude_from_sim no)
+		(at 20.955 156.21 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "3d87a2a6-364c-4418-b0b6-260d5bc46f0c")
+	)
+	(text "V_OUT(s)"
+		(exclude_from_sim no)
+		(at 172.085 102.87 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "3e0d0ead-1df4-405d-9ff2-d73ba663e38c")
+	)
+	(text "Two-terminal DUT"
+		(exclude_from_sim no)
+		(at 134.62 59.69 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "465fd5fa-fbe1-4f1b-b6a6-4d853c8d821f")
+	)
+	(text "−"
+		(exclude_from_sim no)
+		(at 58.42 106.68 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "4c62c79b-05db-4ad5-9c96-e23c6d551358")
+	)
+	(text "AD8138ARZ → AD9226"
+		(exclude_from_sim no)
+		(at 255.905 107.315 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "52969888-d2e4-47e7-8430-30808e3faba3")
+	)
+	(text "AD8138ARZ → AD9226"
+		(exclude_from_sim no)
+		(at 132.08 108.585 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "52b7b545-4544-49c7-a372-becd29488e3e")
+	)
+	(text "Auto-balancing bridge and TIA"
+		(exclude_from_sim no)
+		(at 15.24 18.034 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "574d1246-7194-4ff3-9923-8612614bee3c")
+	)
+	(text "V_EXC(s)"
+		(exclude_from_sim no)
+		(at 41.275 59.69 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "5f33becb-04fb-4ae5-80ba-e5b2462cd8dd")
+	)
+	(text "ΔV_A and ΔV_B use the driver input polarity shown."
+		(exclude_from_sim no)
+		(at 15.875 179.07 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "6ac1de72-31ea-4349-8edd-aeac2a696e2b")
+	)
+	(text "Source range and feedback range switch independently."
+		(exclude_from_sim no)
+		(at 22.225 74.93 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "6b5020be-648d-4154-b953-f6f0601f74d4")
+	)
+	(text "ΔV_A(s) ≈ G_D · [V_H(s) − V_L(s)]"
+		(exclude_from_sim no)
+		(at 160.02 151.765 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "75a04457-1336-445d-a612-5b13e5298234")
+	)
+	(text "Ideal small-signal relationships"
+		(exclude_from_sim no)
+		(at 17.78 146.05 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7626f3f9-3551-459c-835a-490409f240a6")
+	)
+	(text "G_D = 1 + 940 Ω / R_G     R_G: open → 1; 100 Ω → 10.4"
+		(exclude_from_sim no)
+		(at 20.955 135.89 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "795b1fd6-5bd5-4f4c-a0db-51c4efd01a77")
+	)
+	(text "Ranges are nominal. Parasitics and bandwidth are omitted."
+		(exclude_from_sim no)
+		(at 15.875 182.88 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "7e946a45-1395-435e-a024-a75b27c212d9")
+	)
+	(text "+"
+		(exclude_from_sim no)
+		(at 194.31 62.23 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "7fc48c25-fab9-4976-bc8f-563d8fb5e9aa")
+	)
+	(text "DUT-voltage difference"
+		(exclude_from_sim no)
+		(at 132.08 111.76 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "89f34779-7393-4784-9558-789e747a6353")
+	)
+	(text "+"
+		(exclude_from_sim no)
+		(at 58.42 102.235 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "8b214d6d-8245-4cac-b220-7fc5b3a98939")
+	)
+	(text "AD8009AR"
+		(exclude_from_sim no)
+		(at 215.265 74.295 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "8c0e8b55-804f-4109-9e60-989fb515645a")
+	)
+	(text "+"
+		(exclude_from_sim no)
+		(at 58.42 125.73 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "8c222cbe-60b4-426f-a383-12427dc142d3")
+	)
+	(text "Buffered excitation"
+		(exclude_from_sim no)
+		(at 41.275 52.705 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "93f72296-a199-4b7e-b2e5-c03363eefd4c")
+	)
+	(text "Differential voltage sense"
+		(exclude_from_sim no)
+		(at 34.925 93.98 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9851a52a-0440-4e8a-9667-583dd2670f3d")
+	)
+	(text "AD8009AR"
+		(exclude_from_sim no)
+		(at 200.025 119.38 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "9897ffc9-a139-4381-a68e-132382281024")
+	)
+	(text "I_DUT(s)"
+		(exclude_from_sim no)
+		(at 158.75 53.34 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "9db9b838-32c9-4029-94ba-8c772dee74cb")
+	)
+	(text "Feedback range"
+		(exclude_from_sim no)
+		(at 210.185 43.815 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "a0c27715-7252-4ee1-a669-ba892e8f95e5")
+	)
+	(text "V_OUT(s)"
+		(exclude_from_sim no)
+		(at 267.97 55.88 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "afc53084-5633-4bb2-81dd-0ef76e97a087")
+	)
+	(text "Low-node buffer"
+		(exclude_from_sim no)
+		(at 200.025 116.205 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "b2ebf6ea-30ab-48af-ad42-cd03d90be9cc")
+	)
+	(text "TIA output − buffer output"
+		(exclude_from_sim no)
+		(at 255.905 110.49 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "b95f1dd3-514e-4529-addc-900fea2b522c")
+	)
+	(text "Feedback"
+		(exclude_from_sim no)
+		(at 57.15 189.865 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "bf700e52-6ffb-4f5b-9cee-2529aafd9803")
+	)
+	(text "Z_f(s): 25 Ω or 100 Ω"
+		(exclude_from_sim no)
+		(at 210.185 50.165 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "c04f6eb7-b7b1-4d18-b6d6-23e65d2c7b47")
+	)
+	(text "Z_S(s): 25 Ω or 100 Ω"
+		(exclude_from_sim no)
+		(at 88.265 59.69 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "c17e0328-9b73-45df-857f-1ca0fadcfa86")
+	)
+	(text "Voltage measurement"
+		(exclude_from_sim no)
+		(at 17.78 89.535 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c24b9957-0481-433a-a497-4864db878031")
+	)
+	(text "Source range"
+		(exclude_from_sim no)
+		(at 88.265 52.705 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "c40e31d2-1ffd-4552-90dc-15b5e87f1021")
+	)
+	(text "G6S-2-DC5"
+		(exclude_from_sim no)
+		(at 210.185 46.99 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "c6f4b6c0-ff9a-44c1-847c-c864d44cf8cc")
+	)
+	(text "Excitation and current loop"
+		(exclude_from_sim no)
+		(at 17.78 37.465 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ca074241-504d-4fa4-8ba0-cb9c380e92a9")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 142.24 189.865 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "ca2b60f5-c26e-412b-bb7c-d14fef1dae69")
+	)
+	(text "V_L(s) ≈ 0"
+		(exclude_from_sim no)
+		(at 165.1 66.04 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "cb4f9343-7533-4c88-8f51-930624e16369")
+	)
+	(text "−"
+		(exclude_from_sim no)
+		(at 194.31 57.785 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "d5a5b4de-3cb9-45ed-a331-226686770142")
+	)
+	(text "ADC B path"
+		(exclude_from_sim no)
+		(at 255.905 104.14 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "d6ab501d-9709-453f-9f55-0b58887f865c")
+	)
+	(text "Clock"
+		(exclude_from_sim no)
+		(at 118.11 189.865 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "dd094b83-040a-4bcb-963b-b1eca9bc4acc")
+	)
+	(text "V_H(s)"
+		(exclude_from_sim no)
+		(at 26.035 98.425 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "e764e98d-d9d8-49b5-b862-e4b115f3dd22")
+	)
+	(text "Gain relay · G6S-2-DC5     Feedback · 470 Ω per amplifier"
+		(exclude_from_sim no)
+		(at 20.955 131.445 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "e94141cd-cba4-422c-9f74-71f39734bb32")
+	)
+	(text "Z_DUT(s)"
+		(exclude_from_sim no)
+		(at 134.62 56.515 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "ea302dca-006b-4b78-85fc-a36ecded240e")
+	)
+	(text "Device under test"
+		(exclude_from_sim no)
+		(at 134.62 52.705 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "eb0defd5-9979-4511-a154-ddf3cf64ec0f")
+	)
+	(text "Driver gain ≈ 1 · 2.5 V common-mode"
+		(exclude_from_sim no)
+		(at 170.18 135.89 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+			(justify left)
+		)
+		(uuid "f0f4c0ce-43ca-4d2c-bb6e-4c9c868b95f4")
+	)
+	(text "Transimpedance amplifier"
+		(exclude_from_sim no)
+		(at 215.265 70.485 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+		)
+		(uuid "f5cf16a7-0a7e-4e31-8498-d9b46729e5a4")
+	)
+	(text "Current measurement"
+		(exclude_from_sim no)
+		(at 165.735 89.535 0)
+		(effects
+			(font
+				(size 1.83 1.83)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f74b558e-a5d4-451e-8963-5ba0190ada3b")
+	)
+	(text "AD9851 → LPF → AD8009AR"
+		(exclude_from_sim no)
+		(at 41.275 56.515 0)
+		(effects
+			(font
+				(size 1.49 1.49)
+			)
+		)
+		(uuid "fb15fa8b-95e7-4289-8cf3-1394cd260c99")
+	)
+	(text "ΔV_B(s) ≈ V_OUT(s) − V_L(s)"
+		(exclude_from_sim no)
+		(at 160.02 156.21 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left)
+		)
+		(uuid "fde0b5b0-50c7-458d-bcca-e00fd0a0a421")
+	)
+	(text "−"
+		(exclude_from_sim no)
+		(at 58.42 121.285 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(bold yes)
+			)
+		)
+		(uuid "fec474ee-9384-4721-a3e4-0cb1296301cb")
+	)
+	(polyline
+		(pts
+			(xy 15.24 85.09) (xy 156.845 85.09)
+		)
+		(stroke
+			(width 0.68)
+			(type solid)
+			(color 137 163 199 1)
+		)
+		(uuid "0bb5f801-8236-4433-92db-b3fadc395ad2")
+	)
+	(polyline
+		(pts
+			(xy 219.075 118.745) (xy 231.775 118.745)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "1c7d3af0-d5f8-4e32-bfab-f6dd3da79942")
+	)
+	(polyline
+		(pts
+			(xy 62.23 57.785) (xy 71.12 57.785)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "1f0cd95e-6dd7-4675-9cd6-f419340ef73d")
+	)
+	(polyline
+		(pts
+			(xy 183.515 68.58) (xy 186.055 68.58)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(uuid "2162440d-f3ca-48e9-bfeb-4e85ae5edd92")
+	)
+	(polyline
+		(pts
+			(xy 163.195 85.09) (xy 285.115 85.09)
+		)
+		(stroke
+			(width 0.68)
+			(type solid)
+			(color 137 163 199 1)
+		)
+		(uuid "2295314d-47ec-4e89-834f-659dbe5cb35a")
+	)
+	(polyline
+		(pts
+			(xy 24.765 125.73) (xy 55.88 125.73)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "2296a5e7-b5ea-471b-a2bd-432dbd1bff25")
+	)
+	(polyline
+		(pts
+			(xy 208.28 60.325) (xy 273.05 60.325)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "257a9323-d2ec-46cd-a6ca-866d35615d6e")
+	)
+	(polyline
+		(pts
+			(xy 170.815 107.315) (xy 231.775 107.315)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "3accfc08-d762-4827-91eb-fc2bdd5842e6")
+	)
+	(polyline
+		(pts
+			(xy 151.13 57.785) (xy 168.275 57.785)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "4af91272-f770-4225-838f-aa435a21b5ce")
+	)
+	(polyline
+		(pts
+			(xy 184.15 69.215) (xy 185.42 69.215)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(uuid "4eaee7fb-e9cd-4870-93f5-df72a1b25e39")
+	)
+	(polyline
+		(pts
+			(xy 15.24 141.605) (xy 285.115 141.605)
+		)
+		(stroke
+			(width 0.68)
+			(type solid)
+			(color 137 158 112 1)
+		)
+		(uuid "83841442-4da6-4fec-bcb6-cca18317b070")
+	)
+	(polyline
+		(pts
+			(xy 165.735 120.65) (xy 180.975 120.65)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "891effcf-2637-4c0c-a615-bec1de10671d")
+	)
+	(polyline
+		(pts
+			(xy 173.355 57.785) (xy 191.77 57.785)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "ab1163b7-2b57-47b0-8ad4-07b4455e3f5e")
+	)
+	(polyline
+		(pts
+			(xy 76.2 189.865) (xy 83.82 189.865)
+		)
+		(stroke
+			(width 0.21)
+			(type solid)
+			(color 110 71 143 1)
+		)
+		(uuid "b30d20e8-809b-49b3-a1b5-4721002ecb6e")
+	)
+	(polyline
+		(pts
+			(xy 15.24 33.02) (xy 285.115 33.02)
+		)
+		(stroke
+			(width 0.68)
+			(type solid)
+			(color 88 158 154 1)
+		)
+		(uuid "c5c2249b-4300-4be6-987f-69499d2a3c44")
+	)
+	(polyline
+		(pts
+			(xy 104.775 57.785) (xy 118.11 57.785)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "ddcd4bbe-39e7-4c1a-8d8d-3cd6c3136b7f")
+	)
+	(polyline
+		(pts
+			(xy 15.875 189.865) (xy 24.13 189.865)
+		)
+		(stroke
+			(width 0.21)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "de39d624-90b8-4c48-af4b-3dae3e234f09")
+	)
+	(polyline
+		(pts
+			(xy 46.99 189.865) (xy 55.245 189.865)
+		)
+		(stroke
+			(width 0.21)
+			(type solid)
+			(color 162 86 49 1)
+		)
+		(uuid "de80cc68-658f-42c3-bb6b-b60c1295cd3c")
+	)
+	(polyline
+		(pts
+			(xy 15.24 29.21) (xy 285.115 29.21)
+		)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(uuid "e1594841-f6e6-4177-8f5b-9471e2c65509")
+	)
+	(polyline
+		(pts
+			(xy 132.08 189.865) (xy 139.7 189.865)
+		)
+		(stroke
+			(width 0.21)
+			(type solid)
+			(color 157 62 73 1)
+		)
+		(uuid "ebf5f81a-b09f-4660-bbac-43cbfa7e2e44")
+	)
+	(polyline
+		(pts
+			(xy 182.88 67.31) (xy 186.69 67.31)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 42 58 74 1)
+		)
+		(uuid "ee7a7cd5-bf75-4d72-adfb-3428cfba181f")
+	)
+	(polyline
+		(pts
+			(xy 107.95 189.865) (xy 116.205 189.865)
+		)
+		(stroke
+			(width 0.21)
+			(type solid)
+			(color 42 92 164 1)
+		)
+		(uuid "f9cdc850-9f80-4aeb-80c4-cab3fbe4fbf1")
+	)
+	(polyline
+		(pts
+			(xy 24.765 102.235) (xy 55.88 102.235)
+		)
+		(stroke
+			(width 0.29)
+			(type solid)
+			(color 23 99 106 1)
+		)
+		(uuid "fa5a7e7a-3a97-49da-ae18-5cf7b40215a6")
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)

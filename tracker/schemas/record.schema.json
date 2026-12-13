@@ -1,0 +1,937 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "subsystem",
+        "requirement",
+        "simulation",
+        "review",
+        "test",
+        "issue",
+        "decision",
+        "release"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "state": {
+      "enum": [
+        "unknown",
+        "pending",
+        "in_progress",
+        "passed",
+        "failed",
+        "blocked",
+        "not_applicable",
+        "stale"
+      ]
+    },
+    "category": {
+      "enum": [
+        "concept",
+        "implementation",
+        "component_selection",
+        "symbol_footprint",
+        "simulation",
+        "erc_drc",
+        "pcb_layout",
+        "manufacturing",
+        "bringup",
+        "functional",
+        "integration",
+        "performance",
+        "release"
+      ]
+    },
+    "maturity": {
+      "type": "object",
+      "required": [
+        "concept",
+        "implementation",
+        "component_selection",
+        "symbol_footprint",
+        "simulation",
+        "erc_drc",
+        "pcb_layout",
+        "manufacturing",
+        "bringup",
+        "functional",
+        "integration",
+        "performance",
+        "release"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "concept": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "implementation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "component_selection": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "symbol_footprint": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "simulation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "erc_drc": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "pcb_layout": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "manufacturing": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "bringup": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "functional": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "integration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "performance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        },
+        "release": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state"
+          ],
+          "properties": {
+            "state": {
+              "enum": [
+                "unknown",
+                "pending",
+                "in_progress",
+                "passed",
+                "failed",
+                "blocked",
+                "not_applicable",
+                "stale"
+              ]
+            },
+            "records": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "state": {
+                    "const": "passed"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "records"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    "subsystems": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Z]+-[A-Z][A-Z0-9]*-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "criteria": {
+      "type": "string"
+    },
+    "result": {
+      "type": "string"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "configuration": {
+      "type": "string"
+    },
+    "input_hashes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "subsystem"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^[A-Z]+$"
+          }
+        },
+        "required": [
+          "maturity",
+          "sources",
+          "blocks",
+          "depends_on"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "requirement"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^REQ-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources",
+          "category",
+          "requirements",
+          "subsystems",
+          "criteria",
+          "result",
+          "revision",
+          "configuration",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "simulation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^SIM-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources",
+          "category",
+          "requirements",
+          "subsystems",
+          "criteria",
+          "result",
+          "revision",
+          "configuration",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "review"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^REV-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources",
+          "category",
+          "requirements",
+          "subsystems",
+          "criteria",
+          "result",
+          "revision",
+          "configuration",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "test"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^TEST-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources",
+          "category",
+          "requirements",
+          "subsystems",
+          "criteria",
+          "result",
+          "revision",
+          "configuration",
+          "evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "issue"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^ISS-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "decision"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^ADR-[A-Z0-9]+(?:-[A-Z0-9]+)+$"
+          }
+        },
+        "required": [
+          "state",
+          "sources"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "state"
+        ],
+        "properties": {
+          "state": {
+            "const": "passed"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "configuration",
+          "criteria",
+          "result",
+          "revision",
+          "evidence",
+          "input_hashes"
+        ],
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          },
+          "sources": {
+            "minItems": 1
+          },
+          "input_hashes": {
+            "minProperties": 1
+          }
+        }
+      }
+    }
+  ]
+}

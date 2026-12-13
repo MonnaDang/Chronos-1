@@ -1,0 +1,47 @@
+id: AFE
+type: subsystem
+title: Analog front end
+blocks:
+- id: AFE-ABB-001
+  title: Auto-balancing bridge
+- id: AFE-RNG-001
+  title: Range switching
+- id: AFE-DUT-001
+  title: Kelvin DUT interface
+depends_on:
+- PWR
+- EXC
+sources:
+- docs/subsystems/AFE.md
+- hardware/kicad/08_ADC_Front_End.kicad_sch
+maturity:
+  concept:
+    state: in_progress
+  implementation:
+    state: in_progress
+  component_selection:
+    state: unknown
+  symbol_footprint:
+    state: unknown
+  simulation:
+    state: in_progress
+    records:
+    - SIM-ABB-001
+  erc_drc:
+    state: unknown
+  pcb_layout:
+    state: unknown
+  manufacturing:
+    state: blocked
+    records:
+    - ISS-PCB-001
+  bringup:
+    state: unknown
+  functional:
+    state: unknown
+  integration:
+    state: unknown
+  performance:
+    state: unknown
+  release:
+    state: unknown

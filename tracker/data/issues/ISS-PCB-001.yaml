@@ -1,0 +1,9 @@
+id: ISS-PCB-001
+type: issue
+title: Schematic and PCB synchronization
+state: blocked
+sources:
+- hardware/kicad/Chronos-1.kicad_pcb
+related:
+- REV-PCB-001
+result: Update board by schematic and rerun parity and DRC.
