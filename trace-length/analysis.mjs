@@ -431,6 +431,10 @@ export function carrierPlan(rows, strategy, routingMargin) {
         const shortest=sorted[0], longest=sorted.at(-1);
         skew={distance:longest.chronos.length-shortest.chronos.length,shortest,longest};
     }
+    if (strategy==='clock') {
+        const clock=rows.find(lane=>lane.kind==='clock' && !lane.carrierOnly);
+        return {skew,target:Number.isFinite(clock?.total)?clock.total:null};
+    }
     if (!skew || !data.every(lane=>Number.isFinite(lane.total))) return {skew,target:null};
     const longestTotal=Math.max(...data.map(lane=>lane.total));
     if (strategy==='lengthen') return {skew,target:longestTotal,projectedSpread:0};

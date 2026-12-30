@@ -1,4 +1,4 @@
-import {arcGeometry,budget,buses,carrierPlan,isMatchingLane} from './analysis.mjs?v=afe';
+import {arcGeometry,budget,buses,carrierPlan,isMatchingLane} from './analysis.mjs?v=clock-target';
 
 const $=id=>document.getElementById(id);
 const fmt=(number,digits=2)=>Number.isFinite(number)?number.toFixed(digits):'—';
@@ -411,10 +411,12 @@ function refresh(reset=false) {
     text('carrier-spread-detail',plan.skew
         ?plan.skew.shortest.label+' to '+plan.skew.longest.label+' on Chronos-1'
         :'Complete carrier routes required');
-    const targetDetail=strategy==='only-shorten'
+    const targetDetail=strategy==='clock'
+        ?'Suggested carrier = '+fmt(plan.target)+' mm combined '+(gpif?'U9 CLKOUT':'ADC clock')+' − lane EBAZ length.'
+        :strategy==='only-shorten'
         ?'Combined ceiling '+fmt(plan.target)+' mm · Projected combined skew '+fmt(plan.projectedSpread)+' mm.'
         :'Combined target '+fmt(plan.target)+' mm.';
-    text('target-detail',plan.target===null?'Complete routes required for suggestions.'
+    text('target-detail',plan.target===null?(strategy==='clock'?'Complete the clock route to calculate suggestions.':'Complete routes required for suggestions.')
         :targetDetail+' '+(plan.shorteningOnly===false
             ?'Exact matching by shortening alone falls below the '+fmt(plan.floor)+' mm geometric limit. '
             :'')+'The budget result uses the current routes.');

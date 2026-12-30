@@ -6,7 +6,7 @@
     <title>Trace length matching · Chronos-1</title>
     <link rel="stylesheet" href="style.css?v=afe">
     <link rel="stylesheet" href="../report-tabs.css">
-    <script type="module" src="app.mjs?v=r0p5"></script>
+    <script type="module" src="app.mjs?v=clock-target"></script>
 </head>
 <body>
     <header class="topbar">
@@ -115,6 +115,7 @@
             <div class="section-heading">
                 <div><h2 id="table-title">Lane lengths</h2><p id="target-detail">Calculating combined target…</p><p id="clock-reference" hidden></p></div>
                 <label class="settings">Routing plan <select id="routing-plan">
+                    <option value="clock">Use combined clock length</option>
                     <option value="shorten">Prefer shorter routes</option>
                     <option value="only-shorten">Shorten only</option>
                     <option value="lengthen">Lengthen to longest lane</option>
