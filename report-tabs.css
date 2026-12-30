@@ -1,0 +1,15 @@
+.report-tabs {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin-block: 0.5rem;
+}
+.report-tabs a {
+    padding: 0.35rem 0.65rem;
+    border-bottom: 2px solid transparent;
+    color: #155a71;
+    text-decoration: none;
+}
+.report-tabs a:hover { text-decoration: underline; }
+.report-tabs a[aria-current="page"] { border-color: currentColor; font-weight: 650; }

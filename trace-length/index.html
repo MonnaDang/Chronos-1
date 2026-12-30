@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trace length matching · Chronos-1</title>
+    <link rel="stylesheet" href="style.css?v=afe">
+    <link rel="stylesheet" href="../report-tabs.css">
+    <script type="module" src="app.mjs?v=r0p5"></script>
+</head>
+<body>
+    <header class="topbar">
+        <div class="frame topbar-inner">
+            <span class="wordmark"><span class="mark" aria-hidden="true">C1</span> Chronos-1 <span class="muted">/ Verification</span></span>
+            <nav class="report-tabs" aria-label="Verification reports">
+                <a href="../">Mechanical check</a>
+                <a href="./?layout=r0p5" aria-current="page">Trace length</a>
+            </nav>
+        </div>
+    </header>
+    <main class="frame">
+        <section class="intro">
+            <div>
+                <h1>Trace length matching</h1>
+                <p>Inspect the GPIF and ADC buses across both PCBs, or follow the analog front end on Chronos-1.</p>
+            </div>
+            <label class="settings">Reference layout
+                <select id="reference-layout">
+                    <option value="baseline">Project reference</option>
+                    <option value="r0p5">Thanh R0P5 · 20261230_2230</option>
+                </select>
+            </label>
+            <button type="button" id="reset-files" class="secondary">Restore reference layouts</button>
+        </section>
+        <section class="inputs" aria-label="PCB layout files">
+            <div class="source panel">
+                <div><strong>Chronos-1 carrier</strong><small id="chronos-source">Loading reference…</small></div>
+                <label class="file-button">Replace carrier PCB<input id="chronos-file" type="file" accept=".kicad_pcb"></label>
+            </div>
+            <div class="source panel" id="ebaz-input">
+                <div><strong>EBAZ4205 module</strong><small id="ebaz-source">Loading reference…</small></div>
+                <label class="file-button">Replace EBAZ PCB<input id="ebaz-file" type="file" accept=".kicad_pcb"></label>
+            </div>
+        </section>
+        <p id="file-status" role="status" aria-live="polite">Reading reference layouts…</p>
+        <section class="panel workspace" aria-label="Bus and matching settings">
+            <div class="toolbar">
+                <div class="bus-selector" id="bus-selector" role="group" aria-label="Select a route view">
+                    <button type="button" data-bus="fx2" aria-pressed="true">FX2 GPIF</button>
+                    <button type="button" data-bus="a" aria-pressed="false">ADC A</button>
+                    <button type="button" data-bus="b" aria-pressed="false">ADC B</button>
+                    <button type="button" data-bus="afe" aria-pressed="false">Analog front end</button>
+                </div>
+                <div class="settings" id="digital-settings">
+                    <label>Clock <span><input id="frequency" type="number" min="0.1" max="10000" step="any" value="48" required> MHz</span></label>
+                    <label>Budget basis <select id="budget-basis">
+                        <option value="period">Clock period</option>
+                        <option value="length">Longest combined lane</option>
+                        <option value="fixed">Fixed distance</option>
+                    </select></label>
+                    <label>Allowance <span><input id="percent" type="number" min="0" max="100" step="any" value="10" required> %</span></label>
+                    <label id="fixed-allowance" hidden>Skew limit <span><input id="limit-mm" type="number" min="0" step="any" value="10" required> mm</span></label>
+                    <label>FR-4 delay <span><input id="velocity" type="number" min="0.1" max="100" step="any" value="7" required> ps/mm</span></label>
+                </div>
+                <div class="settings" id="analog-settings" hidden>
+                    <label>Signal group <select id="analog-group">
+                        <option value="">All paths</option>
+                    </select></label>
+                </div>
+            </div>
+            <div class="metrics" id="digital-metrics">
+                <div><small>Allowed lane skew</small><strong id="allowance">—</strong><span id="allowance-detail"></span></div>
+                <div><small>Measured lane skew</small><strong id="spread">—</strong><span id="spread-detail"></span></div>
+                <div><small>Max carrier-only skew</small><strong id="carrier-spread">—</strong><span id="carrier-spread-detail"></span></div>
+                <div aria-live="polite"><small id="verdict-label">Clock-period check</small><strong id="verdict">—</strong><span id="verdict-detail"></span></div>
+            </div>
+            <div class="metrics analog-metrics" id="analog-metrics" hidden>
+                <div><small>Paths measured</small><strong id="analog-count">—</strong><span id="analog-count-detail"></span></div>
+                <div><small>ADC A input length difference</small><strong id="analog-delta-a">—</strong><span id="analog-pair-a"></span></div>
+                <div><small>ADC B input length difference</small><strong id="analog-delta-b">—</strong><span id="analog-pair-b"></span></div>
+            </div>
+        </section>
+
+        <section class="view-section" aria-labelledby="view-title">
+            <div class="section-heading">
+                <div><h2 id="view-title">Routed copper</h2><p id="selected-summary">Select a lane in the table to highlight its route.</p></div>
+                <div class="view-settings">
+                    <label><input id="show-bus" type="checkbox" checked> <span id="show-routes">Show other bus lanes</span></label>
+                    <button type="button" id="fit-lane">Fit selected lane</button>
+                    <button type="button" id="fit-boards">Fit boards</button>
+                </div>
+            </div>
+            <div class="views">
+                <figure class="board panel">
+                    <figcaption><strong>Chronos-1</strong><span id="chronos-endpoints">Device pad to A1</span></figcaption>
+                    <canvas id="chronos-canvas" tabindex="0" aria-label="Chronos-1 routed copper. Use plus and minus to zoom and arrow keys to pan."></canvas>
+                    <div class="board-footer"><span id="chronos-route">—</span><span id="chronos-scale">—</span></div>
+                </figure>
+                <figure class="board panel" id="ebaz-view">
+                    <figcaption><strong>EBAZ4205</strong><span>DATA header to Zynq ball</span></figcaption>
+                    <canvas id="ebaz-canvas" tabindex="0" aria-label="EBAZ4205 routed copper, with the series resistor labeled. Use plus and minus to zoom and arrow keys to pan."></canvas>
+                    <div class="board-footer"><span id="ebaz-route">—</span><span id="ebaz-scale">—</span></div>
+                </figure>
+            </div>
+            <div class="legend">
+                <span><i class="swatch front"></i> Front copper</span>
+                <span><i class="swatch inner"></i> Inner copper</span>
+                <span><i class="swatch back"></i> Back copper</span>
+                <span><i class="swatch jumper"></i> Series component</span>
+                <span><i class="hole"></i> Via</span>
+            </div>
+        </section>
+
+        <section class="panel table-panel" id="digital-table" aria-labelledby="table-title">
+            <div class="section-heading">
+                <div><h2 id="table-title">Lane lengths</h2><p id="target-detail">Calculating combined target…</p><p id="clock-reference" hidden></p></div>
+                <label class="settings">Routing plan <select id="routing-plan">
+                    <option value="shorten">Prefer shorter routes</option>
+                    <option value="only-shorten">Shorten only</option>
+                    <option value="lengthen">Lengthen to longest lane</option>
+                </select></label>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead><tr>
+                        <th scope="col">Signal</th><th scope="col">A1 pad</th><th scope="col">FPGA ball</th><th scope="col">EBAZ resistor</th>
+                        <th scope="col">Carrier</th><th scope="col">EBAZ</th><th scope="col">Combined</th>
+                        <th scope="col" id="clock-offset-heading" hidden>vs U9 CLKOUT</th>
+                        <th scope="col">Suggested carrier</th><th scope="col">Carrier change</th><th scope="col">Budget result</th>
+                    </tr></thead>
+                    <tbody id="lanes"></tbody>
+                </table>
+            </div>
+        </section>
+        <section class="panel table-panel" id="analog-table" aria-labelledby="analog-title" hidden>
+            <div class="section-heading">
+                <div><h2 id="analog-title">Analog copper lengths</h2><p>Lengths in mm. Dashed links on the board mark the series components between measured copper segments.</p></div>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead><tr>
+                        <th scope="col">Signal path</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Through</th>
+                        <th scope="col">Copper layers</th><th scope="col">Planar</th><th scope="col">Via depth</th><th scope="col">Total</th>
+                    </tr></thead>
+                    <tbody id="analog-lanes"></tbody>
+                </table>
+            </div>
+        </section>
+        <details class="panel method">
+            <summary>Measurement method and limits</summary>
+            <p>With Clock period selected, the allowance is a percentage of one clock cycle, converted to millimetres using the assumed FR-4 delay. Longest combined lane uses a percentage of the longest combined route in the matching group. Fixed distance uses a limit in millimetres. GPIF includes FD0–FD7 and all four enable and ready signals. Each ADC group includes its data lanes. The three pin-10 jumper signals are outside this check.</p>
+            <p>The GPIF clock reference starts at the U9 outputs. CLKOUT runs from U9.18 through R52 and the EBAZ board to the FPGA ball. IFCLK feedback runs from U9.16 through R53 to FX2 pad U8.20. Both lengths exclude the FX2-to-U9 input traces. The clock offset column shows the difference from CLKOUT, separately from the spread among data and control lanes.</p>
+            <p>Carrier-only skew is the longest minus shortest current Chronos-1 route in the matching group. The shorter routing plan uses the straight-line pad distance on the carrier plus up to 2 mm of routing headroom, then rounds the combined target up to a whole millimetre. Each suggested carrier length subtracts its existing EBAZ length from that target. Shorten only keeps routes already below the target and reports the projected skew. Check the suggestions in KiCad against escape routing, clearances, and other traces.</p>
+            <p>Lengths include routed segments, arcs, and traversed via depth. Connector pins and terminal barrels, resistor bodies, IC propagation, FPGA package delay, and on-chip routing are outside the calculation. Compare the result with the interface setup and hold budget before using it for timing signoff. See the <a href="https://www.ti.com/lit/an/scaa082a/scaa082a.pdf#page=6">FR-4 propagation reference</a>.</p>
+            <p>The analog view measures Chronos-1 copper between listed pads. It sums the copper legs of paths through series components and compares the two ADC input route lengths. The measurements omit device delay and copper pours without a defined trace centerline.</p>
+            <p>Replacements are read in this browser. The checker follows the Chronos-1 A1, U4, U5, U8 and U9 pin assignments, and the EBAZ DATA headers, series resistors and U31 pads. A changed net name, missing part or gap in the route is shown on the affected lane. The reference layouts are available again through Restore reference layouts.</p>
+        </details>
+    </main>
+</body>
+</html>

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chronos-1 Footprint Verification</title>
+<link rel="stylesheet" href="./report-tabs.css">
 <style>
 :root{color-scheme:light;--ink:#15242d;--muted:#53636c;--line:#d8e2e7;--surface:#f2f6f8;--accent:#155a71}
 *{box-sizing:border-box}body{margin:0;background:var(--surface);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
@@ -43,6 +44,10 @@ th{background:#eaf1f4}td:last-child{white-space:nowrap}#summary{line-height:1.55
 <body>
 <main>
 <header>
+<nav class="report-tabs" aria-label="Verification reports">
+    <a href="./" aria-current="page">Mechanical check</a>
+    <a href="./trace-length/?layout=r0p5">Trace length</a>
+</nav>
 <h1>Chronos-1 footprint verification</h1>
 <p id="summary"></p><small id="provenance"></small>
 </header>
